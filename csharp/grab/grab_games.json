@@ -169,11 +169,11 @@
     "Password": "217351",
     "ChineseName": "暗黑血统：战神版",
     "EnglishName": "Darksiders Warmastered Edition",
-    "Size": "36GB",
-    "GameVersion": "Build23328763",
+    "Size": "22.7 GB",
+    "GameVersion": "v20261124",
     "DownloadUrl1": "https://pan.baidu.com/s/1350ZPPLNPfV6beaF0Qh0-A",
     "DownloadUrl2": "https://cloud.189.cn/t/3qee6rZb6jQv",
-    "UpdateDate": "20260523"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "A0006C",
@@ -309,14 +309,14 @@
   },
   {
     "GameCode": "A0014",
-    "Password": "215444",
+    "Password": "827324",
     "ChineseName": "阿提拉：全面战争",
-    "EnglishName": "Total War: Attila",
-    "Size": "25GB",
-    "GameVersion": "v1.0",
+    "EnglishName": "Total War: ATTILA",
+    "Size": "32.6 GB",
+    "GameVersion": "v1.8.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1fPNkFmy3zaCtqVqTj1u8Wg",
     "DownloadUrl2": "https://cloud.189.cn/t/MRnQzmN3iEJj",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "A0015",
@@ -412,10 +412,10 @@
     "ChineseName": "暗星铁律",
     "EnglishName": "Pax Autocratica",
     "Size": "31.9 GB",
-    "GameVersion": "v0.197.0.206943",
+    "GameVersion": "v0.198.0.208741",
     "DownloadUrl1": "https://pan.baidu.com/s/1kCR4D-mAwCbtxGfjWHrPnw",
     "DownloadUrl2": "https://cloud.189.cn/t/zqEzaybuAZvi",
-    "UpdateDate": "20261026"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "A0026",
@@ -720,10 +720,10 @@
     "ChineseName": "黯井微光",
     "EnglishName": "Well Dweller",
     "Size": "1 GB",
-    "GameVersion": "v20260924",
-    "DownloadUrl1": "https://pan.baidu.com/s/1btHlO8iiWa16X6dF7iJdrg",
+    "GameVersion": "v1.0.4.0",
+    "DownloadUrl1": "https://pan.baidu.com/s/1_k-j9KjUsbArJY1HvFQ1ug",
     "DownloadUrl2": "https://cloud.189.cn/t/IjYzuayyQv6b",
-    "UpdateDate": "20260924"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "A0057",
@@ -907,10 +907,10 @@
     "ChineseName": "奥咕和秘密森林",
     "EnglishName": "Ogu and the Secret Forest",
     "Size": "3.5 GB",
-    "GameVersion": "v1.4",
+    "GameVersion": "v1.41",
     "DownloadUrl1": "https://pan.baidu.com/s/1bAV_L3lgxZ5sOnPuk0EPRg",
     "DownloadUrl2": "https://cloud.189.cn/t/URvUrye6jquy",
-    "UpdateDate": "20260815"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "A0074",
@@ -918,10 +918,10 @@
     "ChineseName": "艾诺提亚 失落之歌",
     "EnglishName": "Enotria: The Last Song",
     "Size": "13GB",
-    "GameVersion": "Build25800245",
+    "GameVersion": "v1.011",
     "DownloadUrl1": "https://pan.baidu.com/s/1XUFInISfOq-Lb7KmSEp4aQ",
     "DownloadUrl2": "https://cloud.189.cn/t/VFR363MZVvYj",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "A0075",
@@ -1186,6 +1186,28 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1UnyYE4Flu9iPu5iBoLIpsA",
     "DownloadUrl2": "https://cloud.189.cn/t/yI7nIr2AvA3q",
     "UpdateDate": "20261110"
+  },
+  {
+    "GameCode": "A0099",
+    "Password": "646584",
+    "ChineseName": "Atomcraft",
+    "EnglishName": "Atomcraft",
+    "Size": "200 MB",
+    "GameVersion": "Build26745098",
+    "DownloadUrl1": "https://pan.baidu.com/s/1a9_Vc7zsL5eKvIFJMxZqCw",
+    "DownloadUrl2": "https://cloud.189.cn/t/MzyeM3v6ZbYj",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "A0100",
+    "Password": "055861",
+    "ChineseName": "Am I Nima",
+    "EnglishName": "Am I Nima",
+    "Size": "5 GB",
+    "GameVersion": "v1.0.4",
+    "DownloadUrl1": "https://pan.baidu.com/s/1t8aHnAujfm4eSx05YIwbaQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/MNZnYvqmya6f",
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "A3001",
@@ -1688,10 +1710,10 @@
     "ChineseName": "边缘世界",
     "EnglishName": "RimWorld",
     "Size": "1GB",
-    "GameVersion": "v1.7.5005",
+    "GameVersion": "v1.7.5014",
     "DownloadUrl1": "https://pan.baidu.com/s/1Sib9gfIdK0stbx6rwprqQg",
     "DownloadUrl2": "https://cloud.189.cn/t/RjmqyizYNNBv",
-    "UpdateDate": "20261114"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "B0010",
@@ -2579,10 +2601,10 @@
     "ChineseName": "不同步",
     "EnglishName": "Desynced",
     "Size": "3.4 GB",
-    "GameVersion": "Build24986803",
+    "GameVersion": "v1.0.18475",
     "DownloadUrl1": "https://pan.baidu.com/s/1H0qETMdNQwH8sehRJVP0ZQ",
     "DownloadUrl2": "https://cloud.189.cn/t/mE7nuurQNjU3",
-    "UpdateDate": "20260830"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "B0080",
@@ -3173,10 +3195,10 @@
     "ChineseName": "白指关节",
     "EnglishName": "White Knuckle",
     "Size": "6.2 GB",
-    "GameVersion": "v0.62a",
+    "GameVersion": "v20261126",
     "DownloadUrl1": "https://pan.baidu.com/s/11LHZWIlXubHSlR05vHKMfg",
     "DownloadUrl2": "https://cloud.189.cn/t/faMzmaRRFRZf",
-    "UpdateDate": "20261027"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "B0138",
@@ -3250,10 +3272,10 @@
     "ChineseName": "编程农场",
     "EnglishName": "The Farmer Was Replaced",
     "Size": "1GB",
-    "GameVersion": "Build26100945",
+    "GameVersion": "Build26732695",
     "DownloadUrl1": "https://pan.baidu.com/s/1S5LQeeBYI59A4LuKv1TsPw",
     "DownloadUrl2": "https://cloud.189.cn/t/nmmuY3qmuMnm",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "B0145",
@@ -3370,11 +3392,11 @@
     "Password": "794113",
     "ChineseName": "BRAZILIAN DRUG DEALER 3",
     "EnglishName": "BRAZILIAN DRUG DEALER 3: I OPENED A PORTAL TO HELL IN THE FAVELA TRYING TO REVIVE MIT AIA I NEED TO CLOSE IT",
-    "Size": "700MB",
-    "GameVersion": "Build25114894",
-    "DownloadUrl1": "https://pan.baidu.com/s/1_1ZyUHTVAC9K8q5lDHyO3A",
+    "Size": "1.8 GB",
+    "GameVersion": "Build26340582",
+    "DownloadUrl1": "https://pan.baidu.com/s/1rvWaijiZ5cUeEn0nXIvfHw",
     "DownloadUrl2": "https://cloud.189.cn/t/YFjuIn263Qzq",
-    "UpdateDate": "20260921"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "B0156",
@@ -3470,10 +3492,10 @@
     "ChineseName": "868-BACK",
     "EnglishName": "868-BACK",
     "Size": "600 MB",
-    "GameVersion": "Build25310077",
-    "DownloadUrl1": "https://pan.baidu.com/s/1AYTF7THSDuSpHYdQpdOR1w",
+    "GameVersion": "v263",
+    "DownloadUrl1": "https://pan.baidu.com/s/1aJa3uwyLHRdDLSc5KbT48g",
     "DownloadUrl2": "https://cloud.189.cn/t/vaIbQr2UfQZn",
-    "UpdateDate": "20260921"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "B0165",
@@ -3503,10 +3525,10 @@
     "ChineseName": "不朽遗志",
     "EnglishName": "Valor Mortis",
     "Size": "43.5 GB",
-    "GameVersion": "Build25907482",
+    "GameVersion": "v20261123",
     "DownloadUrl1": "https://pan.baidu.com/s/18gJkoY3Ou0G74CAcC0XhOA",
     "DownloadUrl2": "https://cloud.189.cn/t/RZJRreF7Jzam",
-    "UpdateDate": "20261014"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "B0168",
@@ -3597,6 +3619,28 @@
     "UpdateDate": "20261119"
   },
   {
+    "GameCode": "B0176",
+    "Password": "242773",
+    "ChineseName": "蝙蝠侠 内敌 故事版",
+    "EnglishName": "Batman: The Enemy Within - The Telltale Series",
+    "Size": "32.6 GB",
+    "GameVersion": "Build4499028",
+    "DownloadUrl1": "https://pan.baidu.com/s/1knfQd2o7P7EtvmnKJxY5dQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/aiymUruMZvY3",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "B0177",
+    "Password": "419418",
+    "ChineseName": "BONEWORKS",
+    "EnglishName": "BONEWORKS",
+    "Size": "16.2 GB",
+    "GameVersion": "Build6051516",
+    "DownloadUrl1": "https://pan.baidu.com/s/1xjnPhI4_FOD-YiPt1h3ESQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/YVJnEvAfaUfy",
+    "UpdateDate": "20261129"
+  },
+  {
     "GameCode": "B3001",
     "Password": "524998旧密码254963",
     "ChineseName": "波西亚时光",
@@ -3609,14 +3653,14 @@
   },
   {
     "GameCode": "B3002",
-    "Password": "254115旧密码521447",
+    "Password": "459014",
     "ChineseName": "部落与弯刀",
     "EnglishName": "Sands of Salzaar",
     "Size": "3.5GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "Build26925707",
     "DownloadUrl1": "https://pan.baidu.com/s/1giBv_0uE3NVIuipcT857iA",
     "DownloadUrl2": "https://cloud.189.cn/t/eEvMv26z2uEv",
-    "UpdateDate": "20250103"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "B3004",
@@ -3822,10 +3866,10 @@
     "ChineseName": "BoneTown The Second Coming Edition",
     "EnglishName": "BoneTown: The Second Coming Edition",
     "Size": "8.2 GB",
-    "GameVersion": "Build25044752",
-    "DownloadUrl1": "https://pan.baidu.com/s/15gWnLf6vIKG5tBOb16YFww",
+    "GameVersion": "Build26875003",
+    "DownloadUrl1": "https://pan.baidu.com/s/1DRvLaS58XxR2Tr-WsoIu-Q",
     "DownloadUrl2": "https://cloud.189.cn/t/YvEJnimYfiqm",
-    "UpdateDate": "20260911"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "B5016",
@@ -4086,10 +4130,10 @@
     "ChineseName": "城市：天际线",
     "EnglishName": "Cities: Skylines",
     "Size": "19GB",
-    "GameVersion": "v1.21.1.f9",
+    "GameVersion": "v20261125",
     "DownloadUrl1": "https://pan.baidu.com/s/1_lUbBNlHXnH4Xd9Vq5RIhQ",
     "DownloadUrl2": "https://cloud.189.cn/t/uuY3uaniyE3e",
-    "UpdateDate": "20260706"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "C0007A",
@@ -4335,14 +4379,14 @@
   },
   {
     "GameCode": "C0014C",
-    "Password": "302333",
+    "Password": "593796",
     "ChineseName": "超级马里奥兄弟 惊奇",
     "EnglishName": "Super Mario Bros. Wonder",
     "Size": "5GB",
-    "GameVersion": "v1.0.0模拟器版",
+    "GameVersion": "v20261121",
     "DownloadUrl1": "https://pan.baidu.com/s/1zsuzEyprLl3Yy5UqoY-VMA",
     "DownloadUrl2": "https://cloud.189.cn/t/6Jbqeef6vAFf",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "C0014D",
@@ -4558,11 +4602,11 @@
     "Password": "036757",
     "ChineseName": "尘埃异变2",
     "EnglishName": "GRIME II",
-    "Size": "20GB",
-    "GameVersion": "v1.2.17960d",
+    "Size": "31.7 GB",
+    "GameVersion": "v20261127",
     "DownloadUrl1": "https://pan.baidu.com/s/1Nyms99xYSxr2AhbQOM-R-w",
     "DownloadUrl2": "https://cloud.189.cn/t/nIFN3irI3Qri",
-    "UpdateDate": "20260514"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "C0027",
@@ -5119,11 +5163,11 @@
     "Password": "105187",
     "ChineseName": "超级高尔夫大乱斗",
     "EnglishName": "Super Battle Golf",
-    "Size": "2.3 GB",
-    "GameVersion": "v1.3.0.724",
+    "Size": "3.4 GB",
+    "GameVersion": "v1.4.0.798",
     "DownloadUrl1": "https://pan.baidu.com/s/16HI0PiFn5t8wUckr5UGLiA",
     "DownloadUrl2": "https://cloud.189.cn/t/UBj2Qrn6Rb63",
-    "UpdateDate": "20261019"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "C0075",
@@ -5504,11 +5548,11 @@
     "Password": "743996",
     "ChineseName": "沉没之地",
     "EnglishName": "Sunkenland",
-    "Size": "15.8 GB",
-    "GameVersion": "Build26244764",
+    "Size": "24 GB",
+    "GameVersion": "Build26917198",
     "DownloadUrl1": "https://pan.baidu.com/s/1P7Qdo4GTgkkPkv1hOtbSzg",
     "DownloadUrl2": "https://cloud.189.cn/t/36nYVfzi6b2e",
-    "UpdateDate": "20261030"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "C0111",
@@ -5868,10 +5912,10 @@
     "ChineseName": "持续挖掘",
     "EnglishName": "Keep on Mining!",
     "Size": "300MB",
-    "GameVersion": "Build26291469",
+    "GameVersion": "Build26891888",
     "DownloadUrl1": "https://pan.baidu.com/s/1-WiRTUhnCm47fvo8pBJOZw",
     "DownloadUrl2": "https://cloud.189.cn/t/jIbUfaFNbiYv",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "C0146",
@@ -6022,10 +6066,10 @@
     "ChineseName": "Chrono Gear: Warden of Time",
     "EnglishName": "Chrono Gear: Warden of Time",
     "Size": "1 GB",
-    "GameVersion": "v1.1.19",
-    "DownloadUrl1": "https://pan.baidu.com/s/1Qq9qaVWFAf-jKncLXBNdeQ",
+    "GameVersion": "v1.1.21",
+    "DownloadUrl1": "https://pan.baidu.com/s/1k-aTSiOJyh_8MUffqA66TQ",
     "DownloadUrl2": "https://cloud.189.cn/t/v2aYruINjqI3",
-    "UpdateDate": "20260927"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "C0160",
@@ -6260,14 +6304,14 @@
   },
   {
     "GameCode": "C0181",
-    "Password": "",
-    "ChineseName": "除暴战警3",
-    "EnglishName": "Crackdown 3",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "265476",
+    "ChineseName": "纯粹排球",
+    "EnglishName": "just volleyball",
+    "Size": "500 MB",
+    "GameVersion": "Build26705269",
     "DownloadUrl1": "https://pan.baidu.com/s/1CfMSZfyr7p3n2F0i5xXXCQ",
     "DownloadUrl2": "https://cloud.189.cn/t/7vE7RfN3q6by",
-    "UpdateDate": ""
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "C0182",
@@ -6282,25 +6326,36 @@
   },
   {
     "GameCode": "C0183",
-    "Password": "",
-    "ChineseName": "重生2我独自逆袭",
-    "EnglishName": "Re2 I Rise Alone",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "451774",
+    "ChineseName": "苍翼默示录 神观之梦",
+    "EnglishName": "BlazBlue Centralfiction",
+    "Size": "18 GB",
+    "GameVersion": "v2104",
     "DownloadUrl1": "https://pan.baidu.com/s/1Us65ddL0-r3i_tmEA8WsAw",
     "DownloadUrl2": "https://cloud.189.cn/t/B7ZvQznMzQve",
-    "UpdateDate": ""
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "C0184",
-    "Password": "",
-    "ChineseName": "纯粹排球",
-    "EnglishName": "just volleyball",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "996091",
+    "ChineseName": "CONVRGENCE",
+    "EnglishName": "CONVRGENCE",
+    "Size": "14 GB",
+    "GameVersion": "v1.1.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1bExv3sF7TEXZlST7ASFScw",
     "DownloadUrl2": "https://cloud.189.cn/t/UZjq2ifERVfm",
-    "UpdateDate": ""
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "C0185",
+    "Password": "823510",
+    "ChineseName": "Cursed Words: The Word Game That Isn't",
+    "EnglishName": "Cursed Words: The Word Game That Isn't",
+    "Size": "10.4 GB",
+    "GameVersion": "Build26946711",
+    "DownloadUrl1": "https://pan.baidu.com/s/1e7PNJ5sdzpjUWYtJLiyqcA",
+    "DownloadUrl2": "https://cloud.189.cn/t/qAZZRzBZjUZz",
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "C3001",
@@ -6521,6 +6576,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1tidcOvs-k5y2FCQDFeJs7w",
     "DownloadUrl2": "https://cloud.189.cn/t/vEbAjimIfAve",
     "UpdateDate": "20260921"
+  },
+  {
+    "GameCode": "C3024",
+    "Password": "284941",
+    "ChineseName": "重生2我独自逆袭",
+    "EnglishName": "Re2 I Rise Alone",
+    "Size": "110 GB",
+    "GameVersion": "v20261120",
+    "DownloadUrl1": "https://pan.baidu.com/s/1A6-DIUVpq9yfcHcqKWNSuA",
+    "DownloadUrl2": "https://cloud.189.cn/t/faAzq2vQ3iQ3",
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "C5001",
@@ -6892,8 +6958,8 @@
     "EnglishName": "Island of Rebirth~NTR and Love~",
     "Size": "",
     "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1jfH13nqszpc-Wk95-nRAsg",
-    "DownloadUrl2": "https://cloud.189.cn/t/zmERzeIbQz22",
+    "DownloadUrl1": "",
+    "DownloadUrl2": "",
     "UpdateDate": ""
   },
   {
@@ -7100,10 +7166,10 @@
     "ChineseName": "电脑装机模拟器2",
     "EnglishName": "PC Building Simulator 2",
     "Size": "12GB",
-    "GameVersion": "v1.17.02",
+    "GameVersion": "v1.18",
     "DownloadUrl1": "https://pan.baidu.com/s/1GCquZzke6f0M0rXU0XxRIw",
     "DownloadUrl2": "https://cloud.189.cn/t/UzEvuyIRBBB3",
-    "UpdateDate": "20260925"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "D0004",
@@ -8057,10 +8123,10 @@
     "ChineseName": "帝国霸业银河生存",
     "EnglishName": "Empyrion - Galactic Survival",
     "Size": "18GB",
-    "GameVersion": "v1.19.2",
+    "GameVersion": "v1.20.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1_mXyftLcSpVeB-QbYkdFFA",
     "DownloadUrl2": "https://cloud.189.cn/t/jIZNRfAnyy6r",
-    "UpdateDate": "20260907"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "D0083",
@@ -8200,10 +8266,10 @@
     "ChineseName": "堕落之主",
     "EnglishName": "Lords of the Fallen",
     "Size": "33.5 GB",
-    "GameVersion": "v2.5.593",
+    "GameVersion": "v20261126",
     "DownloadUrl1": "https://pan.baidu.com/s/1YC5Xu994emSlKSBo_E8uQg",
     "DownloadUrl2": "https://cloud.189.cn/t/UrMNrmaaYRr2",
-    "UpdateDate": "20260816"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "D0095",
@@ -8324,7 +8390,7 @@
     "GameVersion": "",
     "DownloadUrl1": "https://pan.baidu.com/s/1g4hyPj8jHXOHqX4eanLx5w",
     "DownloadUrl2": "https://cloud.189.cn/t/2UZJnmBfUz2u",
-    "UpdateDate": ""
+    "UpdateDate": "20250101"
   },
   {
     "GameCode": "D0108",
@@ -8717,10 +8783,10 @@
     "ChineseName": "地壳",
     "EnglishName": "The Crust",
     "Size": "9.5 GB",
-    "GameVersion": "v1.0.19",
+    "GameVersion": "Build26972698",
     "DownloadUrl1": "https://pan.baidu.com/s/1EchXLLnPPjTQ9pFGqE6NfQ",
     "DownloadUrl2": "https://cloud.189.cn/t/re2i2yQ7RJfq",
-    "UpdateDate": "20261017"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "D0153",
@@ -8948,10 +9014,10 @@
     "ChineseName": "断箭",
     "EnglishName": "Broken Arrow",
     "Size": "56.7 GB",
-    "GameVersion": "v1.2.1",
+    "GameVersion": "v1.2.2.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1jdBBiGx7GSkbBcp_ZialoA",
     "DownloadUrl2": "https://cloud.189.cn/t/VjEzq2YF32ya",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "D0174",
@@ -9197,14 +9263,14 @@
   },
   {
     "GameCode": "D0198",
-    "Password": "",
-    "ChineseName": "大步走",
-    "EnglishName": "Big Walk",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1Sz_lW8YyHxUHU27GJufWww",
+    "Password": "527594",
+    "ChineseName": "德拉科与七海之鳞",
+    "EnglishName": "Draco and the Seven Scales",
+    "Size": "1 GB",
+    "GameVersion": "Build26222087",
+    "DownloadUrl1": "https://pan.baidu.com/s/1_boCYIRQ7kDy95_39xjCeA",
     "DownloadUrl2": "https://cloud.189.cn/t/6F3m2uvY3mi2",
-    "UpdateDate": ""
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "D0199",
@@ -9223,10 +9289,10 @@
     "ChineseName": "东京股神 STONKS-9800",
     "EnglishName": "STONKS-9800: Stock Market Simulator",
     "Size": "100 MB",
-    "GameVersion": "Build24802707",
-    "DownloadUrl1": "https://pan.baidu.com/s/1fSfbrL7sGIeOlT-2VI0hFA",
+    "GameVersion": "Build26974201",
+    "DownloadUrl1": "https://pan.baidu.com/s/1vjtdYSlONJXmRr8V5jortA",
     "DownloadUrl2": "https://cloud.189.cn/t/EvQfMvzQziee",
-    "UpdateDate": "20260825"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "D0201",
@@ -9362,14 +9428,14 @@
   },
   {
     "GameCode": "D0213",
-    "Password": "",
-    "ChineseName": "东方红魔乡：新典 the Embodiment of Scarlet Devil.",
-    "EnglishName": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/14ZtPTug3XgYcZR8gT-Ktmg",
+    "Password": "313258",
+    "ChineseName": "钓鱼公司",
+    "EnglishName": "Fishing Inc",
+    "Size": "1 GB",
+    "GameVersion": "Build26168298",
+    "DownloadUrl1": "https://pan.baidu.com/s/1PoRPD_w0MRAVtHM5zn3r6A",
     "DownloadUrl2": "https://cloud.189.cn/t/mai6bqeAj6nq",
-    "UpdateDate": ""
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "D0214",
@@ -9421,10 +9487,10 @@
     "ChineseName": "动物园之星2 虚拟机版",
     "EnglishName": "Planet Zoo 2",
     "Size": "42 GB",
-    "GameVersion": "v1.0.7.1031590",
+    "GameVersion": "v1.0.10.1044119",
     "DownloadUrl1": "https://pan.baidu.com/s/1nrATHsApe6Z4Y9cfLDTo-Q",
     "DownloadUrl2": "https://cloud.189.cn/t/qAFFRryE3ARf",
-    "UpdateDate": "20261030"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "D0219",
@@ -9469,6 +9535,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1yaLwEV_-Ui8h9kt00P_2vA",
     "DownloadUrl2": "https://cloud.189.cn/t/JbqqyajUBZve",
     "UpdateDate": "20261115"
+  },
+  {
+    "GameCode": "D0223",
+    "Password": "587355",
+    "ChineseName": "度假咖啡厅模拟器",
+    "EnglishName": "Vacation Cafe Simulator",
+    "Size": "8.5 GB",
+    "GameVersion": "Build26968829",
+    "DownloadUrl1": "https://pan.baidu.com/s/1f17Rz4uSrNA03CwLlez-WA",
+    "DownloadUrl2": "https://cloud.189.cn/t/UZBVbe6viyEr",
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "D3001",
@@ -9652,10 +9729,10 @@
     "ChineseName": "动物迷城",
     "EnglishName": "Back to the Dawn",
     "Size": "5.1 GB",
-    "GameVersion": "v2.0.0.33",
+    "GameVersion": "v2.0.0.34",
     "DownloadUrl1": "https://pan.baidu.com/s/1Dfz5IVUXaFHh08qsh-W2Nw",
     "DownloadUrl2": "https://cloud.189.cn/t/2Q3MJfURjU7z",
-    "UpdateDate": "20261004"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "D3018",
@@ -10400,10 +10477,10 @@
     "ChineseName": "Elin",
     "EnglishName": "Elin",
     "Size": "3GB",
-    "GameVersion": "v23.352",
+    "GameVersion": "v0.23.362",
     "DownloadUrl1": "https://pan.baidu.com/s/1hpXfpnYVkupxg-flY18rtg",
     "DownloadUrl2": "https://cloud.189.cn/t/bUVjim6j2EVf",
-    "UpdateDate": "20261013"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "E0027",
@@ -10455,10 +10532,10 @@
     "ChineseName": "饿狼传说 群狼之城",
     "EnglishName": "FATAL FURY: City of the Wolves",
     "Size": "35 GB",
-    "GameVersion": "v3.3.2",
+    "GameVersion": "v3.4.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1glJZQCPFKlVtizOFWu9HoQ",
     "DownloadUrl2": "https://cloud.189.cn/t/euA7fmeEjYRr",
-    "UpdateDate": "20261023"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "E0032",
@@ -10522,8 +10599,8 @@
     "EnglishName": "Devil Spire Falls",
     "Size": "",
     "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1xDVmIh6epwYK6oB09j5flA",
-    "DownloadUrl2": "https://cloud.189.cn/t/3Q7NrqiANvMv",
+    "DownloadUrl1": "",
+    "DownloadUrl2": "",
     "UpdateDate": ""
   },
   {
@@ -11478,10 +11555,10 @@
     "ChineseName": "方舟动物园",
     "EnglishName": "Ark Nova",
     "Size": "2 GB",
-    "GameVersion": "Build24954818",
+    "GameVersion": "Build26767693",
     "DownloadUrl1": "https://pan.baidu.com/s/10bNRnm6WRHGK9_v-oJrg2Q",
     "DownloadUrl2": "https://cloud.189.cn/t/nMRRbeMNJNJf",
-    "UpdateDate": "20260907"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "F0060",
@@ -11775,10 +11852,10 @@
     "ChineseName": "房屋建造者",
     "EnglishName": "House Builder",
     "Size": "38.7 GB",
-    "GameVersion": "v20260828",
+    "GameVersion": "v20261121",
     "DownloadUrl1": "https://pan.baidu.com/s/1YQb2derp7NSVetaCwU0H4w",
     "DownloadUrl2": "https://cloud.189.cn/t/bmqeQfIba6bq",
-    "UpdateDate": "20260829"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "F0088",
@@ -11984,10 +12061,10 @@
     "ChineseName": "风暴崛起",
     "EnglishName": "Tempest Rising",
     "Size": "58.4 GB",
-    "GameVersion": "v2.0.2.60956",
+    "GameVersion": "v2.1.0.61180",
     "DownloadUrl1": "https://pan.baidu.com/s/1z841Uljo7WsW9jhlHyAAjg",
     "DownloadUrl2": "https://cloud.189.cn/t/3qmAneza2aay",
-    "UpdateDate": "20261030"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "F0107",
@@ -12027,11 +12104,11 @@
     "Password": "665100",
     "ChineseName": "凡人之罪",
     "EnglishName": "Mortal Sin",
-    "Size": "3GB",
-    "GameVersion": "v1.1",
+    "Size": "4.1 GB",
+    "GameVersion": "Build26839822",
     "DownloadUrl1": "https://pan.baidu.com/s/1lZgN6FcKk-mqOYSea-Bkfw",
     "DownloadUrl2": "https://cloud.189.cn/t/EzYjIrbuUbai",
-    "UpdateDate": "20260819"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "F0111",
@@ -12241,6 +12318,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1jRoWA4vjSJ1ftPHGrl04Bw",
     "DownloadUrl2": "https://cloud.189.cn/t/aErmiyYFVjai",
     "UpdateDate": "20261117"
+  },
+  {
+    "GameCode": "F0130",
+    "Password": "795990",
+    "ChineseName": "服从我吧！最终抉择：路西法",
+    "EnglishName": "Obey Me! Sinner's Choice: Lucifer",
+    "Size": "3.5 GB",
+    "GameVersion": "v20261124",
+    "DownloadUrl1": "https://pan.baidu.com/s/1-EajD6VFeB9HeJ6fZ9etIQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/Fbm6V3BfM7Nv",
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "F3001",
@@ -12897,10 +12985,10 @@
     "ChineseName": "钢铁雄心4",
     "EnglishName": "Hearts of Iron IV",
     "Size": "11.1 GB",
-    "GameVersion": "v20261120",
+    "GameVersion": "v1.20.1.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1wAHXl13x9OoxMy_cJteoyw",
     "DownloadUrl2": "https://cloud.189.cn/t/yIRRjqbMzuma",
-    "UpdateDate": "20261120"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "G0004",
@@ -13047,14 +13135,14 @@
   },
   {
     "GameCode": "G0010",
-    "Password": "899658",
+    "Password": "724261",
     "ChineseName": "格斗领域EX",
     "EnglishName": "FIGHTING EX LAYER",
     "Size": "2.7GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "v1.6.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1Ssul55_JWxEKiaJxpcp8dQ",
     "DownloadUrl2": "https://cloud.189.cn/t/ANVZzyZ73iM3",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "G0011",
@@ -13237,11 +13325,11 @@
     "Password": "630567",
     "ChineseName": "工人与资源 苏维埃共和国",
     "EnglishName": "Workers & Resources: Soviet Republic",
-    "Size": "18GB",
-    "GameVersion": "v1.1.1.7",
+    "Size": "24.7 GB",
+    "GameVersion": "v20261124",
     "DownloadUrl1": "https://pan.baidu.com/s/1QFEuBoU1gKTv_2ApnNRpmQ",
     "DownloadUrl2": "https://cloud.189.cn/t/JveYZv7nMNbq",
-    "UpdateDate": "20260619"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "G0025",
@@ -14370,11 +14458,11 @@
     "Password": "051283",
     "ChineseName": "怪物厨房",
     "EnglishName": "Creature Kitchen",
-    "Size": "1GB",
-    "GameVersion": "v1.1.5b",
+    "Size": "2.1 GB",
+    "GameVersion": "Build26887636",
     "DownloadUrl1": "https://pan.baidu.com/s/174wo4UMP_HwDpuUdjPB6Xw",
     "DownloadUrl2": "https://cloud.189.cn/t/n2iqmmA3UZVz",
-    "UpdateDate": "20261026"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "G0129",
@@ -14382,10 +14470,10 @@
     "ChineseName": "孤山独影",
     "EnglishName": "Cairn",
     "Size": "13 GB",
-    "GameVersion": "Build25929271",
+    "GameVersion": "v1.1.630s",
     "DownloadUrl1": "https://pan.baidu.com/s/1O3Sv0PRKqud3mmsJHzhwgA",
     "DownloadUrl2": "https://cloud.189.cn/t/uuiQvqvQBNBj",
-    "UpdateDate": "20261030"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "G0130",
@@ -14444,14 +14532,14 @@
   },
   {
     "GameCode": "G0135",
-    "Password": "",
-    "ChineseName": "孤岛惊魂3",
-    "EnglishName": "Far Cry 3",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1WGSE8DgCOZIJ_PAOFcXKQw",
+    "Password": "211532",
+    "ChineseName": "Geo-Political Simulator 2027 Edition",
+    "EnglishName": "Geo-Political Simulator 2027 Edition",
+    "Size": "11.8 GB",
+    "GameVersion": "v20261127",
+    "DownloadUrl1": "https://pan.baidu.com/s/15QLPUCMbyBetPlDxlZeZhg",
     "DownloadUrl2": "https://cloud.189.cn/t/Nn6JR3yuEbuy",
-    "UpdateDate": ""
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "G0136",
@@ -14459,10 +14547,10 @@
     "ChineseName": "GTA5 传承版",
     "EnglishName": "Grand Theft Auto V Legacy",
     "Size": "125 GB",
-    "GameVersion": "v20260705",
-    "DownloadUrl1": "https://pan.baidu.com/s/1rCB7TpD5UwwJz7CtzooxyQ",
+    "GameVersion": "v20261129",
+    "DownloadUrl1": "https://pan.baidu.com/s/1WY-2YC4bOJ8fEm6KvvV4WQ",
     "DownloadUrl2": "https://cloud.189.cn/t/YzYR7bRFrUNv",
-    "UpdateDate": "20260705"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "G0137",
@@ -14608,6 +14696,39 @@
     "UpdateDate": "20261114"
   },
   {
+    "GameCode": "G0150",
+    "Password": "247254",
+    "ChineseName": "古惑狼赛车:氮气爆冲",
+    "EnglishName": "Crash Team Racing Nitro-Fueled",
+    "Size": "22.6 GB",
+    "GameVersion": "v1.21",
+    "DownloadUrl1": "https://pan.baidu.com/s/1Mu3GMCvG6X778kAyVdTYfA",
+    "DownloadUrl2": "https://cloud.189.cn/t/FjYNJzQf2eEv",
+    "UpdateDate": "20261120"
+  },
+  {
+    "GameCode": "G0151",
+    "Password": "457211",
+    "ChineseName": "侠盗猎车手6",
+    "EnglishName": "Grand Theft Auto VI",
+    "Size": "208 GB",
+    "GameVersion": "v1.0.2.1",
+    "DownloadUrl1": "https://pan.baidu.com/s/11mq3uUMG6X6yDrrtGwCRFg",
+    "DownloadUrl2": "https://cloud.189.cn/t/YvaQrmYJFRfy",
+    "UpdateDate": "20261130"
+  },
+  {
+    "GameCode": "G0152",
+    "Password": "551858",
+    "ChineseName": "格林默威克之歌",
+    "EnglishName": "Songs of Glimmerwick",
+    "Size": "5 GB",
+    "GameVersion": "v1.17",
+    "DownloadUrl1": "https://pan.baidu.com/s/1zwJl8j12YBPxqlKAmIXgNA",
+    "DownloadUrl2": "https://cloud.189.cn/t/JvaMremumyei",
+    "UpdateDate": "20261130"
+  },
+  {
     "GameCode": "G3001",
     "Password": "6325562",
     "ChineseName": "归家异途2",
@@ -14668,10 +14789,10 @@
     "ChineseName": "钢铁指挥官",
     "EnglishName": "Mechabellum",
     "Size": "15GB",
-    "GameVersion": "Build26211548",
+    "GameVersion": "Build26911013",
     "DownloadUrl1": "https://pan.baidu.com/s/1-7oxQHONTQzuS8v5R7pSDA",
     "DownloadUrl2": "https://cloud.189.cn/t/ZnMBfyFvUJJf",
-    "UpdateDate": "20261029"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "G3010",
@@ -15207,10 +15328,10 @@
     "ChineseName": "火星求生 重启版",
     "EnglishName": "Surviving Mars: Relaunched",
     "Size": "10GB",
-    "GameVersion": "v1.1.1.405907",
+    "GameVersion": "v1.1.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1mfwduTWKmsjDzsQuYNhmKw",
     "DownloadUrl2": "https://cloud.189.cn/t/Y7Bvuy2m2aIv",
-    "UpdateDate": "20260927"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "H0011",
@@ -15544,14 +15665,14 @@
   },
   {
     "GameCode": "H0030A",
-    "Password": "215448旧密码254777",
+    "Password": "329525",
     "ChineseName": "荒野大镖客2救赎2",
     "EnglishName": "Red Dead Redemption 2",
     "Size": "120GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "v1491.50",
     "DownloadUrl1": "https://pan.baidu.com/s/1Vh95d7njqNTfkxYJRnAOFA",
     "DownloadUrl2": "https://cloud.189.cn/t/2Q3mUf3AFJFn",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "H0031",
@@ -16050,14 +16171,14 @@
   },
   {
     "GameCode": "H0072",
-    "Password": "256778",
+    "Password": "104518",
     "ChineseName": "幻想地球",
     "EnglishName": "Imagine Earth",
     "Size": "1.1GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "Build26873732",
     "DownloadUrl1": "https://pan.baidu.com/s/1ovvw5iwI4kT5-eFiLjLTSA",
     "DownloadUrl2": "https://cloud.189.cn/t/b6bqyqQnUZjy",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "H0073",
@@ -16076,10 +16197,10 @@
     "ChineseName": "海狸浮生记",
     "EnglishName": "Timberborn",
     "Size": "3GB",
-    "GameVersion": "v1.1.2.8",
+    "GameVersion": "Build26732583",
     "DownloadUrl1": "https://pan.baidu.com/s/1rK_nkwMb4a_o5s1Y1EFMeA",
     "DownloadUrl2": "https://cloud.189.cn/t/yMjINzQvemUn",
-    "UpdateDate": "20261021"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "H0075",
@@ -16626,10 +16747,10 @@
     "ChineseName": "晃晃人生",
     "EnglishName": "Wobbly Life",
     "Size": "3GB",
-    "GameVersion": "v1.1.0.0",
+    "GameVersion": "v1.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1DUanQHHu_4hPenNJ5p8FKA",
     "DownloadUrl2": "https://cloud.189.cn/t/mqy6jmnuEFze",
-    "UpdateDate": "20260830"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "H0112",
@@ -16886,14 +17007,14 @@
   },
   {
     "GameCode": "H0135",
-    "Password": "",
-    "ChineseName": "Hamster Hunter",
-    "EnglishName": "Hamster Hunter",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1-TYhxgdWqNFta873_eyONg",
+    "Password": "305892",
+    "ChineseName": "海贼王 燃烧之血",
+    "EnglishName": "One Piece Burning Blood",
+    "Size": "15 GB",
+    "GameVersion": "v1.09",
+    "DownloadUrl1": "https://pan.baidu.com/s/1lKs4O2W6pNuWmxy9ykpbaQ",
     "DownloadUrl2": "https://cloud.189.cn/t/2ER7VnQfE7vu",
-    "UpdateDate": ""
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "H0136",
@@ -16956,10 +17077,10 @@
     "ChineseName": "HumanitZ",
     "EnglishName": "HumanitZ",
     "Size": "22.5 GB",
-    "GameVersion": "v1.1",
+    "GameVersion": "v1.1z",
     "DownloadUrl1": "https://pan.baidu.com/s/1H2E0y9QUhJcJTfYAH4-aKQ",
     "DownloadUrl2": "https://cloud.189.cn/t/Rre6biYfyUri",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "H0143",
@@ -17099,10 +17220,10 @@
     "ChineseName": "黑山 起源",
     "EnglishName": "Black Mesa",
     "Size": "32.5 GB",
-    "GameVersion": "v20261117",
+    "GameVersion": "Build26768221",
     "DownloadUrl1": "https://pan.baidu.com/s/1HuRgOlQ_eIqH7c80ilKwhg",
     "DownloadUrl2": "https://cloud.189.cn/t/Y7VvEbvArEfi",
-    "UpdateDate": "20261117"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "H0158",
@@ -17128,14 +17249,14 @@
   },
   {
     "GameCode": "H0160",
-    "Password": "542588",
+    "Password": "804877",
     "ChineseName": "湖",
     "EnglishName": "Lake",
     "Size": "1.7GB",
-    "GameVersion": "Build.14288594",
+    "GameVersion": "Build26129877",
     "DownloadUrl1": "https://cloud.189.cn/t/bqaqQvYVBnIj",
     "DownloadUrl2": "https://cloud.189.cn/t/bqaqQvYVBnIj",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "H0161",
@@ -17363,10 +17484,10 @@
     "ChineseName": "海权 导弹时代的海战",
     "EnglishName": "Sea Power : Naval Combat in the Missile Age",
     "Size": "20GB",
-    "GameVersion": "Build26103404",
+    "GameVersion": "Build26869474",
     "DownloadUrl1": "https://pan.baidu.com/s/1Oev_TRiQeodCXYNThJQt7g",
     "DownloadUrl2": "https://cloud.189.cn/t/rmMveqzEN7Vf",
-    "UpdateDate": "20261025"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "H0182",
@@ -17726,10 +17847,10 @@
     "ChineseName": "核处逢生",
     "EnglishName": "MISERY",
     "Size": "6.8 GB",
-    "GameVersion": "Build26171342",
+    "GameVersion": "Build26823796",
     "DownloadUrl1": "https://pan.baidu.com/s/1X8h28xuf2I1CWJjlXlDNRQ",
     "DownloadUrl2": "https://cloud.189.cn/t/EV3AJjeuQ7ne",
-    "UpdateDate": "20261026"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "H0219",
@@ -17759,10 +17880,10 @@
     "ChineseName": "毁灭战士：黑暗时代",
     "EnglishName": "DOOM: The Dark Ages",
     "Size": "121.7 GB",
-    "GameVersion": "v20261116",
+    "GameVersion": "v20261123",
     "DownloadUrl1": "https://pan.baidu.com/s/1CmmHPexhCQ8aDt0QUoFK9A",
     "DownloadUrl2": "https://cloud.189.cn/t/i2I3If7f267f",
-    "UpdateDate": "20261117"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "H0222",
@@ -17847,10 +17968,10 @@
     "ChineseName": "灰烬之国",
     "EnglishName": "Cinderia",
     "Size": "11.4 GB",
-    "GameVersion": "Build26256605",
+    "GameVersion": "v0.6.13",
     "DownloadUrl1": "https://pan.baidu.com/s/16uj26LtiMlppPx3c6MCXaw",
     "DownloadUrl2": "https://cloud.189.cn/t/3IRrUbqUrAJf",
-    "UpdateDate": "20261028"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "H0230",
@@ -17990,10 +18111,10 @@
     "ChineseName": "黑暗之梦",
     "EnglishName": "Tenebris Somnia",
     "Size": "13 GB",
-    "GameVersion": "Build25968457",
+    "GameVersion": "v1.0.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1RL4L5-0SIezEHS_IjDCSHw",
     "DownloadUrl2": "https://cloud.189.cn/t/UnyyayvmiQFr",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "H0243",
@@ -18019,14 +18140,14 @@
   },
   {
     "GameCode": "H0245",
-    "Password": "",
-    "ChineseName": "Hytale",
-    "EnglishName": "Hytale",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "823229",
+    "ChineseName": "HackHub - Ultimate Hacker Simulator",
+    "EnglishName": "HackHub - Ultimate Hacker Simulator",
+    "Size": "630 MB",
+    "GameVersion": "v2.0.32",
     "DownloadUrl1": "https://pan.baidu.com/s/16Pf5WAv8OQCpKh1gyIks1w",
     "DownloadUrl2": "https://cloud.189.cn/t/2aMZ3emqEjEr",
-    "UpdateDate": ""
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "H0246",
@@ -18093,6 +18214,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1B8ImGL4XPJjKI746cEzqHw",
     "DownloadUrl2": "https://cloud.189.cn/t/NnIri2EZZB73",
     "UpdateDate": "20261117"
+  },
+  {
+    "GameCode": "H0252",
+    "Password": "786180",
+    "ChineseName": "荒神",
+    "EnglishName": "Aragami",
+    "Size": "8.4 GB",
+    "GameVersion": "v01.09",
+    "DownloadUrl1": "https://pan.baidu.com/s/1l4QMgN25DphCLbNT2vlpoA",
+    "DownloadUrl2": "https://cloud.189.cn/t/VFBzqyny2mMv",
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "H3001",
@@ -18386,10 +18518,10 @@
     "ChineseName": "Hey Stranger! I Dare You to Love Me!",
     "EnglishName": "Hey Stranger! I Dare You to Love Me!",
     "Size": "2 GB",
-    "GameVersion": "v0.9.22",
-    "DownloadUrl1": "https://pan.baidu.com/s/16tFddWQZb4vJ0Sc1c9zbvg",
+    "GameVersion": "v0.9.41",
+    "DownloadUrl1": "https://pan.baidu.com/s/1eW9UWZI-2RGZtf_0VKmddw",
     "DownloadUrl2": "https://cloud.189.cn/t/32aeamURJb2a",
-    "UpdateDate": "20260820"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "H5010",
@@ -18665,6 +18797,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1UFMWX_BTBliJSWk2Ekjyhg",
     "DownloadUrl2": "https://cloud.189.cn/t/naQJFrYzyUFr",
     "UpdateDate": "20261011"
+  },
+  {
+    "GameCode": "I0007",
+    "Password": "693936",
+    "ChineseName": "In Stars And Time",
+    "EnglishName": "In Stars And Time",
+    "Size": "500 MB",
+    "GameVersion": "v1.0.8",
+    "DownloadUrl1": "https://pan.baidu.com/s/1zZmCMBNn-1z4OW8D-rDWlQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/2u6RBfeQrArm",
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "I5001",
@@ -18976,14 +19119,14 @@
   },
   {
     "GameCode": "J0009C",
-    "Password": "254887",
+    "Password": "303387",
     "ChineseName": "极限竞速7终极版",
     "EnglishName": "Forza Motorsport 7",
     "Size": "100GB",
     "GameVersion": "v1.174.4791.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1_2EZmin06GhZ4Y9x_y0_Zg",
     "DownloadUrl2": "https://cloud.189.cn/t/2mEbyyM7VZRf",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "J0010",
@@ -19222,10 +19365,10 @@
     "ChineseName": "旧世界",
     "EnglishName": "Old World",
     "Size": "8 GB",
-    "GameVersion": "v1.0.84977",
+    "GameVersion": "v85513",
     "DownloadUrl1": "https://pan.baidu.com/s/11gMcYOKZ5xKQe5XWtMOJkA",
     "DownloadUrl2": "https://cloud.189.cn/t/raMRFzBZzQzm",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "J0030",
@@ -19431,10 +19574,10 @@
     "ChineseName": "饥荒联机版",
     "EnglishName": "Don't Starve Together",
     "Size": "9.1 GB",
-    "GameVersion": "v761239",
+    "GameVersion": "v763928",
     "DownloadUrl1": "https://pan.baidu.com/s/1ATBOGGEvpa3qsQ5RRDKMjA",
     "DownloadUrl2": "https://cloud.189.cn/t/RB7RniZzeER3",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "J0048",
@@ -19651,10 +19794,10 @@
     "ChineseName": "基因守护者2",
     "EnglishName": "Genome Guardian 2",
     "Size": "1000MB",
-    "GameVersion": "Build25938646",
+    "GameVersion": "Build26740650",
     "DownloadUrl1": "https://pan.baidu.com/s/1gyNap3-CmGVvjtmUocYoVQ",
     "DownloadUrl2": "https://cloud.189.cn/t/7rIV3yYFBfMv",
-    "UpdateDate": "20261015"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "J0069",
@@ -19867,14 +20010,14 @@
   },
   {
     "GameCode": "J0087",
-    "Password": "",
-    "ChineseName": "亰都幻都 樱花幻舞",
+    "Password": "054707",
+    "ChineseName": "亰都幻都 -樱花幻舞-",
     "EnglishName": "KYOTO XANADU -the Blooming Phantom-",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1LD74dCMukYId-1zghSjCbg",
+    "Size": "25.5 GB",
+    "GameVersion": "v1.05",
+    "DownloadUrl1": "https://pan.baidu.com/s/1ZtBiA8csk_MyPS34jAx7KQ",
     "DownloadUrl2": "https://cloud.189.cn/t/nANNnaBBb26v",
-    "UpdateDate": ""
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "J0088",
@@ -20102,10 +20245,10 @@
     "ChineseName": "静谧田园",
     "EnglishName": "Village in the Shade",
     "Size": "10.4 GB",
-    "GameVersion": "v20261027",
+    "GameVersion": "v1.32",
     "DownloadUrl1": "https://pan.baidu.com/s/1zy1q8IppMh6P3PcfrlQhbQ",
     "DownloadUrl2": "https://cloud.189.cn/t/Z7BzymqY7vMn",
-    "UpdateDate": "20261027"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "J0109",
@@ -20197,14 +20340,14 @@
   },
   {
     "GameCode": "J0119",
-    "Password": "256320",
+    "Password": "378014",
     "ChineseName": "集合啦 动物森友会",
     "EnglishName": "Animal Crossing: New Horizons",
     "Size": "12GB",
-    "GameVersion": "v1.11.0模拟板",
+    "GameVersion": "v20261127",
     "DownloadUrl1": "https://pan.baidu.com/s/1ZzMm70xAbrbhnEKT3TNXjQ",
     "DownloadUrl2": "https://cloud.189.cn/t/z6RRR3IBf6fu",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "J0121",
@@ -20256,10 +20399,10 @@
     "ChineseName": "精神城市 洛菲会议",
     "EnglishName": "Spirit City: Lofi Sessions",
     "Size": "6.3 GB",
-    "GameVersion": "v2.5.0",
+    "GameVersion": "v2.6.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1AVsC2jR5_eBNw65yz--x8A",
     "DownloadUrl2": "https://cloud.189.cn/t/vAveYjA7juA3",
-    "UpdateDate": "20260826"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "J0128",
@@ -20420,11 +20563,11 @@
     "Password": "495594",
     "ChineseName": "架空地图模拟器",
     "EnglishName": "Fantasy Map Simulator",
-    "Size": "1GB",
-    "GameVersion": "Build24629612",
+    "Size": "2.2 GB",
+    "GameVersion": "Build26786524",
     "DownloadUrl1": "https://pan.baidu.com/s/1hazTjJVtHQImJe_AXSh4cA",
     "DownloadUrl2": "https://cloud.189.cn/t/MjMFRzU7nYJf",
-    "UpdateDate": "20260811"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "J0143",
@@ -20494,14 +20637,14 @@
   },
   {
     "GameCode": "J0149",
-    "Password": "658744",
+    "Password": "300013",
     "ChineseName": "寂静之地 前路漫漫",
     "EnglishName": "A Quiet Place: The Road Ahead",
     "Size": "38GB",
-    "GameVersion": "v1.0.0",
+    "GameVersion": "v91740",
     "DownloadUrl1": "https://pan.baidu.com/s/1btEo7sfvLaQf3dfHdsAenQ",
     "DownloadUrl2": "https://cloud.189.cn/t/QvmAneJRna6b",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "J0150",
@@ -20527,14 +20670,14 @@
   },
   {
     "GameCode": "J0152",
-    "Password": "356222",
+    "Password": "233338",
     "ChineseName": "觉醒异刃",
-    "EnglishName": "AWAKEN Astral Blade",
+    "EnglishName": "AWAKEN - Astral Blade",
     "Size": "6GB",
-    "GameVersion": "v20241022",
+    "GameVersion": "v1.0.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1ngX2h0rs8UwroWedH6MN0A",
     "DownloadUrl2": "https://cloud.189.cn/t/NvqquiVny6ny",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "J0153",
@@ -20784,10 +20927,10 @@
     "ChineseName": "寂静岭f",
     "EnglishName": "SILENT HILL f",
     "Size": "50GB",
-    "GameVersion": "v1.3.388004",
+    "GameVersion": "v1.3.389562.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1o5AZuTTkElraUDcb_Di_HQ",
     "DownloadUrl2": "https://cloud.189.cn/t/UJJZVnu6BBRj",
-    "UpdateDate": "20260627"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "J0177",
@@ -20795,10 +20938,10 @@
     "ChineseName": "绝对魔权",
     "EnglishName": "Absolum",
     "Size": "5.3 GB",
-    "GameVersion": "v20261022",
+    "GameVersion": "v20261120",
     "DownloadUrl1": "https://pan.baidu.com/s/1XXNIYgd6mBme9wL_gH0PjQ",
     "DownloadUrl2": "https://cloud.189.cn/t/3ueiM32EZZvm",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "J0178",
@@ -20817,10 +20960,10 @@
     "ChineseName": "酒馆带老板",
     "EnglishName": "Tavern Keeper",
     "Size": "8.4 GB",
-    "GameVersion": "v0.79.19",
+    "GameVersion": "v0.79.26",
     "DownloadUrl1": "https://pan.baidu.com/s/15dwcGloyTxCeUS1AKzvUVA",
     "DownloadUrl2": "https://cloud.189.cn/t/6raaq2bUjYRv",
-    "UpdateDate": "20261026"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "J0180",
@@ -20905,10 +21048,10 @@
     "ChineseName": "酒店建筑师",
     "EnglishName": "Hotel Architect",
     "Size": "2.4 GB",
-    "GameVersion": "v1.0.4.6",
-    "DownloadUrl1": "https://pan.baidu.com/s/1oOsh9CNbP9Skx-G_46DmFA",
+    "GameVersion": "v20261126",
+    "DownloadUrl1": "https://pan.baidu.com/s/1UczbTmzP3sRNPbKqCnx-uw",
     "DownloadUrl2": "https://cloud.189.cn/t/ueUNnyAr2uEn",
-    "UpdateDate": "20260920"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "J0188",
@@ -21037,10 +21180,10 @@
     "ChineseName": "君王之塔",
     "EnglishName": "Sovereign Tower",
     "Size": "3 GB",
-    "GameVersion": "v1.2.0",
+    "GameVersion": "v1.2.1",
     "DownloadUrl1": "https://pan.baidu.com/s/19loAKU2ZbAd-6YIhk9pg_A",
     "DownloadUrl2": "https://cloud.189.cn/t/fyiEriyuI7jy",
-    "UpdateDate": "20261017"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "J0200",
@@ -21048,10 +21191,10 @@
     "ChineseName": "加拿大死亡之路",
     "EnglishName": "Death Road to Canada",
     "Size": "225.3 MB",
-    "GameVersion": "Build24936165",
-    "DownloadUrl1": "https://pan.baidu.com/s/1ZZVs0AowyXMqjDY08N69LA",
+    "GameVersion": "Build26825145",
+    "DownloadUrl1": "https://pan.baidu.com/s/1oltbGhnebUv6Kk_iikqESw",
     "DownloadUrl2": "https://cloud.189.cn/t/j226RzvA7Nzy",
-    "UpdateDate": "20260827"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "J0201",
@@ -21143,14 +21286,14 @@
   },
   {
     "GameCode": "J0209",
-    "Password": "",
-    "ChineseName": "教团 1886",
-    "EnglishName": "The Order: 1886",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "749367",
+    "ChineseName": "进击的巨人 自由之翼",
+    "EnglishName": "Attack on Titan / A.O.T. Wings of Freedom",
+    "Size": "18.6 GB",
+    "GameVersion": "Build1361480",
     "DownloadUrl1": "https://pan.baidu.com/s/1re1dQKG6oEZApEbFrGWc_g",
     "DownloadUrl2": "https://cloud.189.cn/t/226JNvuAZ7Nv",
-    "UpdateDate": ""
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "J0210",
@@ -21206,6 +21349,39 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1MyFh0CRyzrCj6kXX5XP0zg",
     "DownloadUrl2": "https://cloud.189.cn/t/iaER7jFFnym2",
     "UpdateDate": "20261115"
+  },
+  {
+    "GameCode": "J0215",
+    "Password": "648110",
+    "ChineseName": "Juice Galaxy",
+    "EnglishName": "Juice Galaxy",
+    "Size": "500 MB",
+    "GameVersion": "Build26654935",
+    "DownloadUrl1": "https://pan.baidu.com/s/1ehGlynsX6yd8tk7yY24odw",
+    "DownloadUrl2": "https://cloud.189.cn/t/uuiU32NV7f63",
+    "UpdateDate": "20261127"
+  },
+  {
+    "GameCode": "J0216",
+    "Password": "662530",
+    "ChineseName": "金字塔建造模拟器",
+    "EnglishName": "How They Built the Pyramids",
+    "Size": "2 GB",
+    "GameVersion": "Build26653368",
+    "DownloadUrl1": "https://pan.baidu.com/s/13-KpQqW7BqdZ5FTh_QXKuw",
+    "DownloadUrl2": "https://cloud.189.cn/t/qYbIZvV7FnAn",
+    "UpdateDate": "20261129"
+  },
+  {
+    "GameCode": "J0217",
+    "Password": "804452",
+    "ChineseName": "崛起前线",
+    "EnglishName": "Rising Front",
+    "Size": "12.5 GB",
+    "GameVersion": "v20261027",
+    "DownloadUrl1": "https://pan.baidu.com/s/1piJa2-KGEAmocCuuhuDRqw",
+    "DownloadUrl2": "https://cloud.189.cn/t/jMBrYfqEv6Bj",
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "J3001",
@@ -21657,6 +21833,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1KDCGtNKBIb2bbaR1PHcE1w",
     "DownloadUrl2": "https://cloud.189.cn/t/6ZNRJjeeENZj",
     "UpdateDate": "20261106"
+  },
+  {
+    "GameCode": "J5031",
+    "Password": "712801",
+    "ChineseName": "极上人妻-盛夏派对",
+    "EnglishName": "Perfect Wives: Midsummer Party",
+    "Size": "1 GB",
+    "GameVersion": "v1.0.3",
+    "DownloadUrl1": "https://pan.baidu.com/s/11VpZ5P4lHroOCD8Uoq7b-A",
+    "DownloadUrl2": "https://cloud.189.cn/t/myYRrujY7n2q",
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "K0001",
@@ -22397,13 +22584,14 @@
   },
   {
     "GameCode": "K0057",
-    "ChineseName": "控制 共振",
-    "EnglishName": "CONTROL Resonant",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1AS2Vpd53z8GBBssTf2g_jw",
+    "Password": "450420",
+    "ChineseName": "卡包英雄",
+    "EnglishName": "Booster Pack Heroes",
+    "Size": "1.3 GB",
+    "GameVersion": "v1.0.59d",
+    "DownloadUrl1": "https://pan.baidu.com/s/13abBXcJA2JUtdzF-Sy4PTw",
     "DownloadUrl2": "https://cloud.189.cn/t/IFn22qEju6Jn",
-    "UpdateDate": ""
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "K0058",
@@ -22608,11 +22796,11 @@
     "Password": "419955",
     "ChineseName": "矿脉探寻",
     "EnglishName": "Orebound",
-    "Size": "7.1 GB",
-    "GameVersion": "Build24863543",
+    "Size": "9 GB",
+    "GameVersion": "Build26788746",
     "DownloadUrl1": "https://pan.baidu.com/s/1-fZCwH521ZKA9EMwY1vLjA",
     "DownloadUrl2": "https://cloud.189.cn/t/ZvqMNjaieMje",
-    "UpdateDate": "20260823"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "K0079",
@@ -22671,14 +22859,14 @@
   },
   {
     "GameCode": "K0084",
-    "Password": "3280021",
+    "Password": "119097",
     "ChineseName": "快餐模拟器",
     "EnglishName": "Fast Food Simulator",
-    "Size": "5GB",
-    "GameVersion": "Build.18403770",
+    "Size": "6.9 GB",
+    "GameVersion": "Build26829654",
     "DownloadUrl1": "https://pan.baidu.com/s/1lbjVNoKZo5ZZR1tLTkDbBA",
     "DownloadUrl2": "https://cloud.189.cn/t/r2AnYvMvMBbq",
-    "UpdateDate": "20250514"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "K0085",
@@ -22829,10 +23017,10 @@
     "ChineseName": "狂热运输3",
     "EnglishName": "Transport Fever 3",
     "Size": "69.3 GB",
-    "GameVersion": "v40420",
+    "GameVersion": "v40444",
     "DownloadUrl1": "https://pan.baidu.com/s/1lfw_PY0gD3cKf8X6MS3gIA",
     "DownloadUrl2": "https://cloud.189.cn/t/2miquiEnu2Uf",
-    "UpdateDate": "20261009"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "K0100",
@@ -22840,10 +23028,10 @@
     "ChineseName": "克里夫 巴克猛鬼追魂 复苏",
     "EnglishName": "Clive Barker's Hellraiser: Revival",
     "Size": "80 GB",
-    "GameVersion": "v1.2.1.228103",
+    "GameVersion": "v1.3.0.228270",
     "DownloadUrl1": "https://pan.baidu.com/s/1iU2uizCO1XUxxoEl8xi16Q",
     "DownloadUrl2": "https://cloud.189.cn/t/2E3yQbJFRj6r",
-    "UpdateDate": "20261112"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "K0101",
@@ -22888,6 +23076,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1oah6v97Ff1QRoug-lw_whA",
     "DownloadUrl2": "https://cloud.189.cn/t/IruUNjvuA3im",
     "UpdateDate": "20261111"
+  },
+  {
+    "GameCode": "K0105",
+    "Password": "635289",
+    "ChineseName": "砍木公司",
+    "EnglishName": "Chop Chop Inc.",
+    "Size": "3.6 GB",
+    "GameVersion": "Build26565495",
+    "DownloadUrl1": "https://pan.baidu.com/s/1BaBFKPGj0IPdfIYHMIAKWQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/uqEfIn322QFj",
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "K3001",
@@ -22994,10 +23193,10 @@
     "ChineseName": "KOTAMON 妹妹麦片盒开出超稀有卡牌 我干脆当垃圾清运工集齐整套藏品怒赚百万美元",
     "EnglishName": "KOTAMON: My Sis Found A Super-Rare Card In Her Cereal Box, So I Became A Garbage Man To Find The Entire Collection And Earn $1,000,000",
     "Size": "1.5 GB",
-    "GameVersion": "v1.0.5",
+    "GameVersion": "v1.0.9",
     "DownloadUrl1": "https://pan.baidu.com/s/1ynEpWxmxuy3CDIG5heQoJg",
     "DownloadUrl2": "https://cloud.189.cn/t/EJrAZfMFzqqu",
-    "UpdateDate": "20261024"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "L.DMLZ001",
@@ -23324,10 +23523,10 @@
     "ChineseName": "林中小女巫",
     "EnglishName": "Little Witch in the Woods",
     "Size": "4GB",
-    "GameVersion": "v7.4.3.0",
+    "GameVersion": "v7.5.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1sOXrEiVm1vYfFdghR2wDjg",
     "DownloadUrl2": "https://cloud.189.cn/t/6beq6j7bqYjq",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "L0014",
@@ -24200,14 +24399,14 @@
   },
   {
     "GameCode": "L0082",
-    "Password": "231554",
+    "Password": "456623",
     "ChineseName": "路易鬼屋3",
     "EnglishName": "Luigi's Mansion 3",
     "Size": "8GB",
-    "GameVersion": "v1.0.0_yuzuEA2077",
+    "GameVersion": "v20261122",
     "DownloadUrl1": "https://pan.baidu.com/s/113AGpZdrSdw8SXm1uw71CA",
     "DownloadUrl2": "https://cloud.189.cn/t/qqAvi2qMF3Ef",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "L0083",
@@ -24391,10 +24590,10 @@
     "ChineseName": "料理模拟器",
     "EnglishName": "Cooking Simulator",
     "Size": "15GB",
-    "GameVersion": "v7.6.1",
+    "GameVersion": "v7.7.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1g-jWkVDbwxrUZdqZ-4pgvA",
     "DownloadUrl2": "https://cloud.189.cn/t/fEzyaaVbuiQb",
-    "UpdateDate": "20261023"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "L0105",
@@ -24577,11 +24776,11 @@
     "Password": "396360",
     "ChineseName": "落日余晖",
     "EnglishName": "IfSunSets",
-    "Size": "23.4 GB",
-    "GameVersion": "Build26156454",
+    "Size": "19.2 GB",
+    "GameVersion": "Build26862340",
     "DownloadUrl1": "https://pan.baidu.com/s/1UHI2_uDMP2pBbtIEqvh6cA",
     "DownloadUrl2": "https://cloud.189.cn/t/aeARBjeu2iia",
-    "UpdateDate": "20261029"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "L0122",
@@ -24820,10 +25019,10 @@
     "ChineseName": "啦嗒铛",
     "EnglishName": "Ratatan",
     "Size": "2GB",
-    "GameVersion": "v1.1.9",
+    "GameVersion": "v1.2.4",
     "DownloadUrl1": "https://pan.baidu.com/s/1AWYP6g47cPfd4gdbyfjWpg",
     "DownloadUrl2": "https://cloud.189.cn/t/yY3uqquURfaq",
-    "UpdateDate": "20261015"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "L0146",
@@ -25094,11 +25293,11 @@
     "Password": "637639",
     "ChineseName": "立方体奥德赛",
     "EnglishName": "Cubic Odyssey",
-    "Size": "6 GB",
-    "GameVersion": "v1.4.0.3",
+    "Size": "7.1 GB",
+    "GameVersion": "v1.4.2.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1l2qltsnS7gjjXbulR30lFg",
     "DownloadUrl2": "https://cloud.189.cn/t/6RJzMzRjmmei",
-    "UpdateDate": "20261027"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "L0171",
@@ -25157,14 +25356,14 @@
   },
   {
     "GameCode": "L0176",
-    "Password": "",
-    "ChineseName": "Lucid Blocks",
-    "EnglishName": "Lucid Blocks",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1dfoGzv7xXwORvXr6cbqk1Q",
+    "Password": "652246",
+    "ChineseName": "雷霆孤影",
+    "EnglishName": "VOIN",
+    "Size": "4 GB",
+    "GameVersion": "Build26765445",
+    "DownloadUrl1": "https://pan.baidu.com/s/1aa9_CSqzg89kK4Hpgjvw0w",
     "DownloadUrl2": "https://cloud.189.cn/t/vAJJJ3uaimU3",
-    "UpdateDate": ""
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "L0177",
@@ -25179,14 +25378,14 @@
   },
   {
     "GameCode": "L0178",
-    "Password": "",
-    "ChineseName": "莉莉的世界 XD",
-    "EnglishName": "lily's world XD",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1n3uowto3qQesKnYcyhtrpQ",
+    "Password": "764168",
+    "ChineseName": "Loot Loop",
+    "EnglishName": "Loot Loop",
+    "Size": "750 MB",
+    "GameVersion": "v1.2",
+    "DownloadUrl1": "https://pan.baidu.com/s/1jaH32G_Abf4JNq8wbELtxQ",
     "DownloadUrl2": "https://cloud.189.cn/t/fIBVRbNJ3qea",
-    "UpdateDate": ""
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "L0179",
@@ -25212,14 +25411,14 @@
   },
   {
     "GameCode": "L0181",
-    "Password": "",
-    "ChineseName": "恋狱～月狂病～",
-    "EnglishName": "CARTAGRA",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "998236",
+    "ChineseName": "龙背上的骑兵3",
+    "EnglishName": "Drakengard 3",
+    "Size": "20.4 GB",
+    "GameVersion": "v20261126",
     "DownloadUrl1": "https://pan.baidu.com/s/1-mq1o41H_1OqamyoycsXUw",
     "DownloadUrl2": "https://cloud.189.cn/t/QBZ3UfY3Ifqa",
-    "UpdateDate": ""
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "L0182",
@@ -25275,6 +25474,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1qCeb-XpQDm845juFilD7Cw",
     "DownloadUrl2": "https://cloud.189.cn/t/jYfQjeyEJryq",
     "UpdateDate": "20261114"
+  },
+  {
+    "GameCode": "L0187",
+    "Password": "301977",
+    "ChineseName": "莱卡：鲜血铸就",
+    "EnglishName": "Laika: Aged Through Blood",
+    "Size": "15 GB",
+    "GameVersion": "v1.0.14",
+    "DownloadUrl1": "https://pan.baidu.com/s/1DrNGhmIFVM4o8B8AHhAaMg",
+    "DownloadUrl2": "https://cloud.189.cn/t/nQZnum22Qrqy",
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "L3001",
@@ -25444,13 +25654,13 @@
   {
     "GameCode": "L3018",
     "Password": "951312",
-    "ChineseName": "影之刃零 虚拟机版",
+    "ChineseName": "影之刃零",
     "EnglishName": "Phantom Blade Zero",
     "Size": "145 GB",
-    "GameVersion": "v20261103",
+    "GameVersion": "Build26367565",
     "DownloadUrl1": "https://pan.baidu.com/s/18v9kZ_9tGiDZvGgMquG8ng",
     "DownloadUrl2": "https://cloud.189.cn/t/aENrUbzY7Fju",
-    "UpdateDate": "20261102"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "L5001",
@@ -25557,10 +25767,10 @@
     "ChineseName": "邻居大叔",
     "EnglishName": "UncleNeighbor:uncle Dating Simulator",
     "Size": "1GB",
-    "GameVersion": "Build25022445",
+    "GameVersion": "v1.2.19",
     "DownloadUrl1": "https://pan.baidu.com/s/1Xg5Ct5is-_4ihxvNBNbgyw",
     "DownloadUrl2": "https://cloud.189.cn/t/B7ZzAnvmQrUr",
-    "UpdateDate": "20260905"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "L5010",
@@ -26290,14 +26500,14 @@
   },
   {
     "GameCode": "M0008",
-    "Password": "356664",
+    "Password": "647688",
     "ChineseName": "马里奥赛车8",
     "EnglishName": "Mario Kart 8 Deluxe",
-    "Size": "10GB",
-    "GameVersion": "v2.0.0_1DLC_yuzuEA2613豪华版",
+    "Size": "25.1 GB",
+    "GameVersion": "v4.0.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1ryFWY4q6KnkLlRB46T7pJA",
     "DownloadUrl2": "https://cloud.189.cn/t/vaEZBvrQR3qm",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "M0009",
@@ -26422,14 +26632,14 @@
   },
   {
     "GameCode": "M0017",
-    "Password": "336522",
-    "ChineseName": "魔兽争霸3：冰封王座合集",
+    "Password": "730915",
+    "ChineseName": "魔兽争霸3：冰封王座",
     "EnglishName": "Warcraft III：Frozen Throne",
     "Size": "3.5GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "v1.27.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1qpfA1cbdVr2u4grl74rqyA",
     "DownloadUrl2": "https://cloud.189.cn/t/FBjumyr6ZJna",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "M0017A",
@@ -27097,10 +27307,10 @@
     "ChineseName": "咩咩启示录",
     "EnglishName": "Cult of the Lamb",
     "Size": "4.5GB",
-    "GameVersion": "v1.5.26.1055",
+    "GameVersion": "v1.5.26.1059",
     "DownloadUrl1": "https://pan.baidu.com/s/1FdWYgaaOvZW9H6Eni9TV9w",
     "DownloadUrl2": "https://cloud.189.cn/t/aUbINfRrAzQz",
-    "UpdateDate": "20260827"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "M0071",
@@ -27515,10 +27725,10 @@
     "ChineseName": "M工业",
     "EnglishName": "Mindustry",
     "Size": "170MB",
-    "GameVersion": "v160.4",
+    "GameVersion": "v160.8",
     "DownloadUrl1": "https://pan.baidu.com/s/1j5cm7BDzibumVwxQOh5DAg",
     "DownloadUrl2": "https://cloud.189.cn/t/NvUZ3yUniqQz",
-    "UpdateDate": "20260921"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "M0105",
@@ -27566,14 +27776,14 @@
   },
   {
     "GameCode": "M0108",
-    "Password": "",
-    "ChineseName": "迷你舒适房间：Lo-Fi",
-    "EnglishName": "Mini Cozy Room: Lo-Fi",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1aPGLdNIOrIaKv4fRZ1Yusw",
+    "Password": "782189",
+    "ChineseName": "冒险霓虹",
+    "EnglishName": "Advent NEON",
+    "Size": "1.7 GB",
+    "GameVersion": "Build26514596",
+    "DownloadUrl1": "https://pan.baidu.com/s/1p1ixic0m4fygLXLS-X6HnQ",
     "DownloadUrl2": "https://cloud.189.cn/t/iiaemmbuyAJv",
-    "UpdateDate": ""
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "M0109",
@@ -27636,10 +27846,10 @@
     "ChineseName": "牧场模拟器",
     "EnglishName": "Ranch Simulator: Build, Hunt, Farm",
     "Size": "17.7 GB",
-    "GameVersion": "Build24926363",
+    "GameVersion": "v1.37.4s",
     "DownloadUrl1": "https://pan.baidu.com/s/1X2cPcbeXVdbwHIaQ6nRP1g",
     "DownloadUrl2": "https://cloud.189.cn/t/mQ3mEbRnErYn",
-    "UpdateDate": "20260827"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "M0115",
@@ -27665,14 +27875,14 @@
   },
   {
     "GameCode": "M0117",
-    "Password": "",
-    "ChineseName": "漫漫长路 沙巫之旅",
-    "EnglishName": "Caravan SandWitch",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1v2RB-Ue7NhRMJFUOIgB4mA",
+    "Password": "053994",
+    "ChineseName": "迷你舒适房间：Lo-Fi",
+    "EnglishName": "Mini Cozy Room: Lo-Fi",
+    "Size": "3.6 GB",
+    "GameVersion": "v1.08.00",
+    "DownloadUrl1": "https://pan.baidu.com/s/1gntaKsmvFR-fIWiLKFnoWQ",
     "DownloadUrl2": "https://cloud.189.cn/t/6Fv6ZnMNzeMj",
-    "UpdateDate": ""
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "M0118",
@@ -28384,10 +28594,10 @@
     "ChineseName": "猛将三国",
     "EnglishName": "Three Kingdoms Mushouden",
     "Size": "6.2 GB",
-    "GameVersion": "v2.6.1",
+    "GameVersion": "Build26639918",
     "DownloadUrl1": "https://pan.baidu.com/s/1ixz5DuldnoW3KZ0N_njuvw",
     "DownloadUrl2": "https://cloud.189.cn/t/U3MvumFJzaEj",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "M0187",
@@ -28406,10 +28616,10 @@
     "ChineseName": "美少女梦工场 预言之子",
     "EnglishName": "Princess Maker: Children of Revelation",
     "Size": "3 GB",
-    "GameVersion": "v20261018",
+    "GameVersion": "v1.1.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1J0xUOYcST4m6xGnsCTnO5Q",
     "DownloadUrl2": "https://cloud.189.cn/t/IVjMn2JZF3ii",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "M0190",
@@ -28527,10 +28737,10 @@
     "ChineseName": "密室逃脱模拟器2",
     "EnglishName": "Escape Simulator 2",
     "Size": "16.8 GB",
-    "GameVersion": "v20260922",
+    "GameVersion": "v22866r",
     "DownloadUrl1": "https://pan.baidu.com/s/1q5Y1sD9UE6cKr3qP43AGsQ",
     "DownloadUrl2": "https://cloud.189.cn/t/JBBRBjU773ia",
-    "UpdateDate": "20260922"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "M0203",
@@ -28582,10 +28792,10 @@
     "ChineseName": "模拟太空飞行",
     "EnglishName": "Reentry - A Space Flight Simulator",
     "Size": "20GB",
-    "GameVersion": "Build25295180",
+    "GameVersion": "Build26526978",
     "DownloadUrl1": "https://pan.baidu.com/s/1i3dP8MkAALbaI_ixtIp4dQ",
     "DownloadUrl2": "https://cloud.189.cn/t/yaArIbrqUjUr",
-    "UpdateDate": "20261016"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "M0208",
@@ -28615,10 +28825,10 @@
     "ChineseName": "MX Bikes",
     "EnglishName": "MX Bikes",
     "Size": "2.4 GB",
-    "GameVersion": "Build23566986",
-    "DownloadUrl1": "https://pan.baidu.com/s/1UyA23HWjoQ1-B6NE0657iA",
+    "GameVersion": "Build26852311",
+    "DownloadUrl1": "https://pan.baidu.com/s/1KkoBlDgy_HTXqSIJICAlvg",
     "DownloadUrl2": "https://cloud.189.cn/t/rmIFfiRVJby2",
-    "UpdateDate": "20260609"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "M0211",
@@ -28644,14 +28854,14 @@
   },
   {
     "GameCode": "M0213",
-    "Password": "",
-    "ChineseName": "猫猫邮局",
-    "EnglishName": "Catto's Post Office",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1YNh-23lCS6d_2LqVVw0p3Q",
+    "Password": "791759",
+    "ChineseName": "梅尔沃放置2 符文之地冒险",
+    "EnglishName": "Melvor Idle 2: A RuneScape Adventure",
+    "Size": "2 GB",
+    "GameVersion": "v0.11.6",
+    "DownloadUrl1": "https://pan.baidu.com/s/15gpSg58YfIoTmX7G1OUp_A",
     "DownloadUrl2": "https://cloud.189.cn/t/7VRBZnYFRrQf",
-    "UpdateDate": ""
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "M0214",
@@ -28688,14 +28898,14 @@
   },
   {
     "GameCode": "M0217",
-    "Password": "",
-    "ChineseName": "迷魅狩猎",
-    "EnglishName": "MIMESIS",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/15erzzDdlPheyOJWG_c7afg",
+    "Password": "481025",
+    "ChineseName": "哞琪牛奶屋",
+    "EnglishName": "Milki Delivery",
+    "Size": "300 MB",
+    "GameVersion": "v1.0.2",
+    "DownloadUrl1": "https://pan.baidu.com/s/1EDP0PWteNIBH2YQY-rKx-g",
     "DownloadUrl2": "https://cloud.189.cn/t/nqYFVfbUrUJr",
-    "UpdateDate": ""
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "M0218",
@@ -28726,8 +28936,8 @@
     "EnglishName": "Train Sim World® 7",
     "Size": "",
     "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1FLcYEuacV3MQVDi3qMQmfQ",
-    "DownloadUrl2": "https://cloud.189.cn/t/Zz6vEbVfiEny",
+    "DownloadUrl1": "",
+    "DownloadUrl2": "",
     "UpdateDate": ""
   },
   {
@@ -28780,10 +28990,10 @@
     "ChineseName": "慢速公路",
     "EnglishName": "Slow Roads",
     "Size": "600 MB",
-    "GameVersion": "Build25484863",
-    "DownloadUrl1": "https://pan.baidu.com/s/1mF0g7yAoZNpCeYNgUhaF_Q",
+    "GameVersion": "v1.0.2",
+    "DownloadUrl1": "https://pan.baidu.com/s/1ZzY6ytU6bPZOA7sr7hPOGw",
     "DownloadUrl2": "https://cloud.189.cn/t/6b2AjyQj2aay",
-    "UpdateDate": "20260925"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "M0226",
@@ -28791,10 +29001,10 @@
     "ChineseName": "梅莫莉：治愈物语",
     "EnglishName": "Memory of Memorie : A Chill Story",
     "Size": "1.1 GB",
-    "GameVersion": "v2.1.0",
+    "GameVersion": "v2.2.0",
     "DownloadUrl1": "https://pan.baidu.com/s/10qN2iqw668y4o07S2A3Wsg",
     "DownloadUrl2": "https://cloud.189.cn/t/y2MNV367ZVZn",
-    "UpdateDate": "20261019"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "M0227",
@@ -28902,8 +29112,8 @@
     "EnglishName": "Advent NEON",
     "Size": "",
     "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1f3X48zfNhM_kuqU-gcFLUg",
-    "DownloadUrl2": "https://cloud.189.cn/t/vIZBn2VnIZ73",
+    "DownloadUrl1": "",
+    "DownloadUrl2": "",
     "UpdateDate": ""
   },
   {
@@ -29088,10 +29298,10 @@
     "ChineseName": "迷你空管",
     "EnglishName": "Mini Airways - ATC simulator",
     "Size": "1.5GB",
-    "GameVersion": "v1.2.27",
+    "GameVersion": "v1.0.57",
     "DownloadUrl1": "https://pan.baidu.com/s/1JVzOEV8FXk0PAcTLQVdppw",
     "DownloadUrl2": "https://cloud.189.cn/t/bayumevmayi2",
-    "UpdateDate": "20260912"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "M3017",
@@ -30459,14 +30669,14 @@
   },
   {
     "GameCode": "N0060",
-    "Password": "213520",
+    "Password": "995409",
     "ChineseName": "逆转检察官1&2 御剑精选集",
     "EnglishName": "Ace Attorney Investigations Collection",
     "Size": "8GB",
-    "GameVersion": "v1.0.0.1模拟器整合版",
+    "GameVersion": "Build20413232",
     "DownloadUrl1": "https://pan.baidu.com/s/1WxcOHBNo5nDnICI5WMmlmA",
     "DownloadUrl2": "https://cloud.189.cn/t/uu6FFr7V3yYj",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "N0061",
@@ -30672,10 +30882,10 @@
     "ChineseName": "逆袭重启",
     "EnglishName": "Rebooted Fate",
     "Size": "74 GB",
-    "GameVersion": "Build22974585",
-    "DownloadUrl1": "https://pan.baidu.com/s/1ESi-Ap-uZOEA4CPnz77xGg",
+    "GameVersion": "Build24588608",
+    "DownloadUrl1": "https://pan.baidu.com/s/1Z-UHtI8XmSR3XUrDvm2jfg",
     "DownloadUrl2": "https://cloud.189.cn/t/RjUrQjiUJjYn",
-    "UpdateDate": "20260701"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "N0080",
@@ -30727,10 +30937,10 @@
     "ChineseName": "纳斯卡26",
     "EnglishName": "iRacing Studios NASCAR 26",
     "Size": "65 GB",
-    "GameVersion": "v20261015",
+    "GameVersion": "v20261119",
     "DownloadUrl1": "https://pan.baidu.com/s/1Jw8TbSP9dYSmV-EWiVN76A",
     "DownloadUrl2": "https://cloud.189.cn/t/QreUzyaaMfIj",
-    "UpdateDate": "20261020"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "N0085",
@@ -30759,11 +30969,11 @@
     "Password": "550323",
     "ChineseName": "尼瓦利斯之夜",
     "EnglishName": "Nivalis Nights",
-    "Size": "42 GB",
-    "GameVersion": "Build26118043",
+    "Size": "30.2 GB",
+    "GameVersion": "v20261120",
     "DownloadUrl1": "https://pan.baidu.com/s/1HzCUP0XWBo8Uy72QrF8Eqg",
     "DownloadUrl2": "https://cloud.189.cn/t/YRj2Ubrem6Vn",
-    "UpdateDate": "20261023"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "N0088",
@@ -30782,10 +30992,10 @@
     "ChineseName": "Nientum Op.ZERO",
     "EnglishName": "Nientum - Op.ZERO",
     "Size": "4 GB",
-    "GameVersion": "v20261022",
+    "GameVersion": "Build26614335",
     "DownloadUrl1": "https://pan.baidu.com/s/1Uq3U7SykjLKuUqnN3uka_w",
     "DownloadUrl2": "https://cloud.189.cn/t/7rquQnnQrUrm",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "N0090",
@@ -30811,14 +31021,14 @@
   },
   {
     "GameCode": "N0092",
-    "Password": "",
-    "ChineseName": "钠克的大冒险",
-    "EnglishName": "Knack",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "361732",
+    "ChineseName": "No Asteroids",
+    "EnglishName": "No Asteroids",
+    "Size": "1 GB",
+    "GameVersion": "v20261127",
     "DownloadUrl1": "https://pan.baidu.com/s/1g8R8Zys_933ChRs1B_XSig",
     "DownloadUrl2": "https://cloud.189.cn/t/MbAVJf2UnUJj",
-    "UpdateDate": ""
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "N0093",
@@ -31184,6 +31394,17 @@
     "UpdateDate": "20261110"
   },
   {
+    "GameCode": "N5023",
+    "Password": "054395",
+    "ChineseName": "诺提里森：于黎明之前－珍藏版",
+    "EnglishName": "Noctilucent: Before Dawn - Collector's Edition",
+    "Size": "5 GB",
+    "GameVersion": "Build26754006",
+    "DownloadUrl1": "https://pan.baidu.com/s/1w0GV2w9GWHzm0jPCYlE_lw",
+    "DownloadUrl2": "https://cloud.189.cn/t/nii2Q3yaAZRb",
+    "UpdateDate": "20261122"
+  },
+  {
     "GameCode": "O.DMLZ001",
     "Password": "256444",
     "ChineseName": "Overlord不死者之王 合集",
@@ -31321,10 +31542,10 @@
     "ChineseName": "欧陆风云5",
     "EnglishName": "Europa Universalis V",
     "Size": "15.5 GB",
-    "GameVersion": "Build26043558",
+    "GameVersion": "v1.4.9",
     "DownloadUrl1": "https://pan.baidu.com/s/1Eape6MjHTqzpSrrVISGxBw",
     "DownloadUrl2": "https://cloud.189.cn/t/BJvIBrB7BZji",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "O0015",
@@ -31350,14 +31571,14 @@
   },
   {
     "GameCode": "O0017",
-    "Password": "",
-    "ChineseName": "OHV",
-    "EnglishName": "OHV",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1SJl_HhmKqybIA_fQAoIC0Q",
+    "Password": "803866",
+    "ChineseName": "Ostriv",
+    "EnglishName": "Ostriv",
+    "Size": "600 MB",
+    "GameVersion": "Build26979720",
+    "DownloadUrl1": "https://pan.baidu.com/s/1PI5Qg74vVTyGA6ONQdO3kA",
     "DownloadUrl2": "https://cloud.189.cn/t/m6ZrumABbmei",
-    "UpdateDate": ""
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "O0018",
@@ -31388,8 +31609,8 @@
     "EnglishName": "OPERATOR",
     "Size": "",
     "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1Y23hdqo9vgyT2qc333LrvA",
-    "DownloadUrl2": "https://cloud.189.cn/t/J3QnqqaAVjea",
+    "DownloadUrl1": "",
+    "DownloadUrl2": "",
     "UpdateDate": ""
   },
   {
@@ -31783,10 +32004,10 @@
     "ChineseName": "破碎的像素地牢",
     "EnglishName": "Shattered Pixel Dungeon",
     "Size": "105MB",
-    "GameVersion": "v4.0.0",
+    "GameVersion": "v4.0.3",
     "DownloadUrl1": "https://pan.baidu.com/s/1oK45PJa7oH88zZg2LaoswA",
     "DownloadUrl2": "https://cloud.189.cn/t/yMzaIziuUnYv",
-    "UpdateDate": "20260911"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "P0029",
@@ -31893,10 +32114,10 @@
     "ChineseName": "破门而入2 北方特遣队",
     "EnglishName": "Door Kickers 2: Task Force North",
     "Size": "3GB",
-    "GameVersion": "v1.12",
+    "GameVersion": "Build26984476",
     "DownloadUrl1": "https://pan.baidu.com/s/16MsR_xiX2v8p5qv3uL1tsQ",
     "DownloadUrl2": "https://cloud.189.cn/t/aAjMfeM3Y7fq",
-    "UpdateDate": "20260804"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "P0042",
@@ -31980,11 +32201,11 @@
     "Password": "970523",
     "ChineseName": "平行人生",
     "EnglishName": "Paralives",
-    "Size": "8GB",
-    "GameVersion": "v0.1.9.20637",
+    "Size": "19 GB",
+    "GameVersion": "v0.1.10.20685",
     "DownloadUrl1": "https://pan.baidu.com/s/1bxQTc3p8buXSmA5k13wdAQ",
     "DownloadUrl2": "https://cloud.189.cn/t/EZF7jyInYFju",
-    "UpdateDate": "20261009"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "P0050",
@@ -32036,10 +32257,10 @@
     "ChineseName": "Pronoun Palace",
     "EnglishName": "Pronoun Palace",
     "Size": "1 GB",
-    "GameVersion": "v1.2.11",
+    "GameVersion": "v1.3.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1OVaXuXlaClztOe_Aa3QjVQ",
     "DownloadUrl2": "https://cloud.189.cn/t/FRFf6j6ZfQFf",
-    "UpdateDate": "20261008"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "P0055",
@@ -32266,11 +32487,11 @@
     "Password": "920704",
     "ChineseName": "Paradise Lust 3",
     "EnglishName": "Paradise Lust 3",
-    "Size": "4 GB",
-    "GameVersion": "v0.8.2a",
-    "DownloadUrl1": "https://pan.baidu.com/s/1yR7v7UZeaL82VSe_JpbUWg",
+    "Size": "5.3 GB",
+    "GameVersion": "v0.11.0b",
+    "DownloadUrl1": "https://pan.baidu.com/s/1AhxPUFyOJ-8-G_Vty-oWTw",
     "DownloadUrl2": "https://cloud.189.cn/t/NFj26feeA3ay",
-    "UpdateDate": "20260809"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "P5011",
@@ -32289,10 +32510,10 @@
     "ChineseName": "Paradise Lust 2",
     "EnglishName": "Paradise Lust 2",
     "Size": "4 GB",
-    "GameVersion": "v1.0.4b",
-    "DownloadUrl1": "https://pan.baidu.com/s/179i5jwxnjLmq5gTtOodvWg",
+    "GameVersion": "v1.0.4g",
+    "DownloadUrl1": "https://pan.baidu.com/s/1AlmMB78zBegiP27QvcA0Nw",
     "DownloadUrl2": "https://cloud.189.cn/t/IFnuQjyIzEbe",
-    "UpdateDate": "20260809"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "P5013",
@@ -32399,10 +32620,10 @@
     "ChineseName": "缺氧",
     "EnglishName": "Oxygen Not Included",
     "Size": "5.1 GB",
-    "GameVersion": "v20260713",
+    "GameVersion": "v20261120",
     "DownloadUrl1": "https://pan.baidu.com/s/1qM6QRBBg7_jFToz90ZRoow",
     "DownloadUrl2": "https://cloud.189.cn/t/EBnmqyZzemIj",
-    "UpdateDate": "20260713"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "Q0003",
@@ -32563,11 +32784,11 @@
     "Password": "936561",
     "ChineseName": "群星",
     "EnglishName": "Stellaris",
-    "Size": "30GB",
-    "GameVersion": "v4.5.4",
+    "Size": "35.7 GB",
+    "GameVersion": "v20261124",
     "DownloadUrl1": "https://pan.baidu.com/s/1rS0UDG-NyrmdhGiKDwkAug",
     "DownloadUrl2": "https://cloud.189.cn/t/7RnuyqZFj6ja",
-    "UpdateDate": "20261113"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Q0011",
@@ -32696,10 +32917,10 @@
     "ChineseName": "求生之路2",
     "EnglishName": "Left 4 Dead 2",
     "Size": "22 GB",
-    "GameVersion": "Build23990068",
+    "GameVersion": "Build26770911",
     "DownloadUrl1": "https://pan.baidu.com/s/1erupO5-dgYuuvEAAnNfozA",
     "DownloadUrl2": "https://cloud.189.cn/t/NzaMbiMVRrE3",
-    "UpdateDate": "20260704"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "Q0022",
@@ -32718,10 +32939,10 @@
     "ChineseName": "潜水员戴夫",
     "EnglishName": "DAVE THE DIVER",
     "Size": "7.5 GB",
-    "GameVersion": "v1.0.6.2125",
+    "GameVersion": "v1.0.6.2132",
     "DownloadUrl1": "https://pan.baidu.com/s/1bGwOY2wgkruvC8csONFKrg",
     "DownloadUrl2": "https://cloud.189.cn/t/ZR7r6r32EJbe",
-    "UpdateDate": "20261108"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "Q0024",
@@ -32927,10 +33148,10 @@
     "ChineseName": "奇迹时代4",
     "EnglishName": "Age of Wonders 4",
     "Size": "35GB",
-    "GameVersion": "v20261104",
+    "GameVersion": "v1.017.004.127390",
     "DownloadUrl1": "https://pan.baidu.com/s/1vvf6oaZVQy1_UtXsnCY2aw",
     "DownloadUrl2": "https://cloud.189.cn/t/EzayumayEVzy",
-    "UpdateDate": "20261104"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "Q0040A",
@@ -33510,10 +33731,10 @@
     "ChineseName": "潜行者2 切尔诺贝利之心",
     "EnglishName": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
     "Size": "170 GB",
-    "GameVersion": "v2.1.0",
+    "GameVersion": "Build26123434",
     "DownloadUrl1": "https://pan.baidu.com/s/1O-U8Q-1TYfJYR4lP-JpiLw",
     "DownloadUrl2": "https://cloud.189.cn/t/73eAvuNVJbQr",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "Q0104",
@@ -33697,10 +33918,10 @@
     "ChineseName": "全民高尔夫 环球之旅",
     "EnglishName": "EVERYBODY'S GOLF HOT SHOTS",
     "Size": "40GB",
-    "GameVersion": "v1.0.14",
+    "GameVersion": "v1.0.15",
     "DownloadUrl1": "https://pan.baidu.com/s/1onCttH1bXbShAj6uKiEU-g",
     "DownloadUrl2": "https://cloud.189.cn/t/6F7jM3FjyMB3",
-    "UpdateDate": "20260825"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Q0122",
@@ -33852,8 +34073,8 @@
     "EnglishName": "KovaaK's",
     "Size": "",
     "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1TTuigY58hopKLqZRZ5IJrQ",
-    "DownloadUrl2": "https://cloud.189.cn/t/Q7Vfyena6Nra",
+    "DownloadUrl1": "",
+    "DownloadUrl2": "",
     "UpdateDate": ""
   },
   {
@@ -33884,10 +34105,10 @@
     "ChineseName": "青蛙的空之绿洲",
     "EnglishName": "Ropuka's Idle Island",
     "Size": "250 MB",
-    "GameVersion": "Build24638719",
-    "DownloadUrl1": "https://pan.baidu.com/s/157Lb5w_MWhrb8goa54LciQ",
+    "GameVersion": "Build26821964",
+    "DownloadUrl1": "https://pan.baidu.com/s/1izkGKfBVLr3xPbcHBkK7rQ",
     "DownloadUrl2": "https://cloud.189.cn/t/my2yUr7FFfIr",
-    "UpdateDate": "20260828"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Q0139",
@@ -35123,25 +35344,25 @@
   },
   {
     "GameCode": "R0081",
-    "Password": "",
-    "ChineseName": "Rolling Line",
-    "EnglishName": "Rolling Line",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1OajK5teBR2VbIx-dYh29Pw",
+    "Password": "019406",
+    "ChineseName": "如风：盗贼之歌",
+    "EnglishName": "Zefyr: A Thief's Melody",
+    "Size": "3.2 GB",
+    "GameVersion": "Build26864250",
+    "DownloadUrl1": "https://pan.baidu.com/s/1mCYH2O9woqDepab8PEPx1w",
     "DownloadUrl2": "https://cloud.189.cn/t/zeiqqeR7NVJn",
-    "UpdateDate": ""
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "R0082",
-    "Password": "",
-    "ChineseName": "瑞奇与叮当系列",
-    "EnglishName": "Ratchet & Clank",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "064272",
+    "ChineseName": "Rollout Inline",
+    "EnglishName": "Rollout Inline",
+    "Size": "2 GB",
+    "GameVersion": "v0.5.6",
     "DownloadUrl1": "https://pan.baidu.com/s/1zGhKNzI6hqaCnI7dEM7mfA",
     "DownloadUrl2": "https://cloud.189.cn/t/EzqQ7ffUnAzi",
-    "UpdateDate": ""
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "R0083",
@@ -35153,6 +35374,28 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1GFsPRx6EkKDt5rBP4dLQlg",
     "DownloadUrl2": "https://cloud.189.cn/t/VBJNvyeE77N3",
     "UpdateDate": "20261112"
+  },
+  {
+    "GameCode": "R0084",
+    "Password": "836449",
+    "ChineseName": "人中北斗",
+    "EnglishName": "Fist of the North Star: Lost Paradise",
+    "Size": "36.5 GB",
+    "GameVersion": "v20261126",
+    "DownloadUrl1": "https://pan.baidu.com/s/1_gd_VqhQLipKEaCunDb_nA",
+    "DownloadUrl2": "https://cloud.189.cn/t/eiQvMjAZf6zy",
+    "UpdateDate": "20261126"
+  },
+  {
+    "GameCode": "R0085",
+    "Password": "722276",
+    "ChineseName": "RIG Riot",
+    "EnglishName": "RIG Riot",
+    "Size": "5 GB",
+    "GameVersion": "Build25550140",
+    "DownloadUrl1": "https://pan.baidu.com/s/1MIAWu66MHFd4bePORB4bvw",
+    "DownloadUrl2": "https://cloud.189.cn/t/QrYRFfQbMZ3i",
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "R3001",
@@ -35263,6 +35506,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1beiP00erHIevFFVScDcJjA",
     "DownloadUrl2": "https://cloud.189.cn/t/amAfInmqEVzu",
     "UpdateDate": "20260908"
+  },
+  {
+    "GameCode": "R5008",
+    "Password": "751667",
+    "ChineseName": "人妻三国志 ～曹操贞操保卫战～",
+    "EnglishName": "Three Kingdoms: Cao Cao's Chastity Defense",
+    "Size": "1.7 GB",
+    "GameVersion": "v20261122",
+    "DownloadUrl1": "https://pan.baidu.com/s/1c13YkCRtpTHAJo6DjFO1yg",
+    "DownloadUrl2": "https://cloud.189.cn/t/ZJJraa3IZJnq",
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "S.DMDY001",
@@ -36036,14 +36290,14 @@
   },
   {
     "GameCode": "S0024",
-    "Password": "263558",
+    "Password": "700513",
     "ChineseName": "十三机兵防卫圈",
-    "EnglishName": "13 Sentinels: Aegis",
-    "Size": "7GB",
-    "GameVersion": "v1.0_yuzuEA2714",
+    "EnglishName": "13 Sentinels: Aegis Rim",
+    "Size": "9.5 GB",
+    "GameVersion": "v20261120",
     "DownloadUrl1": "https://pan.baidu.com/s/1Cfkmb_NQ-n4N2saW9trygw",
     "DownloadUrl2": "https://cloud.189.cn/t/MfYZFnvy2mEv",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "S0025",
@@ -36216,10 +36470,10 @@
     "ChineseName": "沙丘：香料战争",
     "EnglishName": "Dune: Spice Wars",
     "Size": "6GB",
-    "GameVersion": "v2.2.8.33019",
+    "GameVersion": "v2.2.8.33026",
     "DownloadUrl1": "https://pan.baidu.com/s/15EtNfVvaS0joOZBjyiYeWg",
     "DownloadUrl2": "https://cloud.189.cn/t/6nmAjmRJNj6z",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "S0036",
@@ -36740,14 +36994,14 @@
   },
   {
     "GameCode": "S0076",
-    "Password": "2548887旧密码256444.632548",
+    "Password": "775785",
     "ChineseName": "上行战场",
     "EnglishName": "The Ascent",
     "Size": "21GB",
-    "GameVersion": "v72946",
+    "GameVersion": "v28961",
     "DownloadUrl1": "https://pan.baidu.com/s/1GhFQH2CTYgDvhpyy2R39RQ",
     "DownloadUrl2": "https://cloud.189.cn/t/yMnqArmimaIr",
-    "UpdateDate": "20250212"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "S0077",
@@ -37041,10 +37295,10 @@
     "ChineseName": "收获日2",
     "EnglishName": "PAYDAY 2",
     "Size": "36.1 GB",
-    "GameVersion": "v247.1",
+    "GameVersion": "v249",
     "DownloadUrl1": "https://pan.baidu.com/s/1fmxdJY_gKFWTk6oxZAl1UA",
     "DownloadUrl2": "https://cloud.189.cn/t/buE3m2qqmEBr",
-    "UpdateDate": "20260907"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "S0100A",
@@ -37444,14 +37698,14 @@
   },
   {
     "GameCode": "S0133",
-    "Password": "254889",
+    "Password": "699264",
     "ChineseName": "赏金奇兵3",
-    "EnglishName": "DESPERADOS III",
-    "Size": "16GB",
-    "GameVersion": "v1.0",
+    "EnglishName": "Desperados III",
+    "Size": "22.7 GB",
+    "GameVersion": "v1.5.8.r36101.f",
     "DownloadUrl1": "https://pan.baidu.com/s/1nXQMJaL40gHLBOd-KondEg",
     "DownloadUrl2": "https://cloud.189.cn/t/zYze6nQBrAfu",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "S0134",
@@ -37866,10 +38120,10 @@
     "ChineseName": "石匠",
     "EnglishName": "Stonemachia",
     "Size": "11.9 GB",
-    "GameVersion": "Build25657045",
-    "DownloadUrl1": "https://pan.baidu.com/s/1SNgXmQpChKfV4WrHgEvNLA",
+    "GameVersion": "Build26850772",
+    "DownloadUrl1": "https://pan.baidu.com/s/15cbsPf14CNVXCDmVc-1x_Q",
     "DownloadUrl2": "https://cloud.189.cn/t/uqy6biEzYzQb",
-    "UpdateDate": "20261002"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "S0166",
@@ -37910,10 +38164,10 @@
     "ChineseName": "沙金工业",
     "EnglishName": "Sandustry",
     "Size": "1 GB",
-    "GameVersion": "v0.6.0",
+    "GameVersion": "v0.6.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1K3WME2n2DywI86dm0Ukkcg",
     "DownloadUrl2": "https://cloud.189.cn/t/EjqieiEj6VZn",
-    "UpdateDate": "20261023"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "S0170",
@@ -37921,10 +38175,10 @@
     "ChineseName": "神陨之地",
     "EnglishName": "Shattered Divinities",
     "Size": "3.3 GB",
-    "GameVersion": "Build25704083",
+    "GameVersion": "v1.0.26102501",
     "DownloadUrl1": "https://pan.baidu.com/s/1QfxedevxnH4hHsNVjyP2Qw",
     "DownloadUrl2": "https://cloud.189.cn/t/fuINruqmymM3",
-    "UpdateDate": "20261021"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "S0171",
@@ -38427,10 +38681,10 @@
     "ChineseName": "失落王国",
     "EnglishName": "Stolen Realm",
     "Size": "6GB",
-    "GameVersion": "v1.3.1",
+    "GameVersion": "v20261127",
     "DownloadUrl1": "https://pan.baidu.com/s/1LMdG-7_VAWWYNGlEOlIP6A",
     "DownloadUrl2": "https://cloud.189.cn/t/uqUzyy6bYzqy",
-    "UpdateDate": "20261021"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "S0233",
@@ -38570,10 +38824,10 @@
     "ChineseName": "杀手 暗杀世界",
     "EnglishName": "HITMAN World of Assassination",
     "Size": "79 GB",
-    "GameVersion": "v3.290.1",
+    "GameVersion": "v3.300",
     "DownloadUrl1": "https://pan.baidu.com/s/1ZecuLjJePZ9BaJIcxaq_Pg",
     "DownloadUrl2": "https://cloud.189.cn/t/F7NbA3nyAnAj",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "S0246",
@@ -38856,10 +39110,10 @@
     "ChineseName": "首都高赛车",
     "EnglishName": "Tokyo Xtreme Racer",
     "Size": "11.3 GB",
-    "GameVersion": "v1.6.1",
+    "GameVersion": "v1.6.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1B98uCzO-DIO_EXNlQkASCQ",
     "DownloadUrl2": "https://cloud.189.cn/t/3i6vMfeIZJzm",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "S0272",
@@ -39164,10 +39418,10 @@
     "ChineseName": "霜港迷城",
     "EnglishName": "Frosthaven",
     "Size": "36GB",
-    "GameVersion": "v20261018",
+    "GameVersion": "v1.0.34595",
     "DownloadUrl1": "https://pan.baidu.com/s/1pSAQX1EhmaHfHlzFXDNeLw",
     "DownloadUrl2": "https://cloud.189.cn/t/22qMjqUVzUFn",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "S0301",
@@ -39362,10 +39616,10 @@
     "ChineseName": "闪电十一人 英雄们的胜利之路",
     "EnglishName": "INAZUMA ELEVEN: Victory Road",
     "Size": "57.6 GB",
-    "GameVersion": "v7.1.2",
+    "GameVersion": "v7.2.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1pQnzD7m-cdqNcSoDLKlNXw",
     "DownloadUrl2": "https://cloud.189.cn/t/VrqMrmjE3eEz",
-    "UpdateDate": "20260803"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "S0321",
@@ -39373,10 +39627,10 @@
     "ChineseName": "神力科莎 拉力",
     "EnglishName": "Assetto Corsa Rally",
     "Size": "25.6 GB",
-    "GameVersion": "v5.4.3",
+    "GameVersion": "v0.7",
     "DownloadUrl1": "https://pan.baidu.com/s/1dT24oHqex851DQgPmQkEcA",
     "DownloadUrl2": "https://cloud.189.cn/t/r63a22iiiENz",
-    "UpdateDate": "20260912"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "S0322",
@@ -39560,10 +39814,10 @@
     "ChineseName": "失物招领有限公司",
     "EnglishName": "Lost and Found Co.",
     "Size": "2GB",
-    "GameVersion": "v1.2.2",
+    "GameVersion": "v1.2.2b",
     "DownloadUrl1": "https://pan.baidu.com/s/179Wszyz0KcVtFso7Ks7YKw",
     "DownloadUrl2": "https://cloud.189.cn/t/2MfiEzFzqaam",
-    "UpdateDate": "20261028"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "S0339",
@@ -39934,10 +40188,10 @@
     "ChineseName": "Staffer Retro 异能追忆",
     "EnglishName": "Staffer Retro : A Supernatural Mystery Quest",
     "Size": "6.4 GB",
-    "GameVersion": "v1.1.5",
-    "DownloadUrl1": "https://pan.baidu.com/s/1yUmDYytBMrRZcLwMHemRwQ",
+    "GameVersion": "Build26911863",
+    "DownloadUrl1": "https://pan.baidu.com/s/1SlY9dwi7ShGGcwRhQm6qPA",
     "DownloadUrl2": "https://cloud.189.cn/t/JZVnmam2Inqm",
-    "UpdateDate": "20260923"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "S0373",
@@ -40216,13 +40470,146 @@
   },
   {
     "GameCode": "S0398",
-    "ChineseName": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
-    "EnglishName": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "471630",
+    "ChineseName": "时间石英",
+    "EnglishName": "Chronoquartz",
+    "Size": "2 GB",
+    "GameVersion": "Build25644692",
     "DownloadUrl1": "https://pan.baidu.com/s/18txFkOttR9Ka7nWphCRfuQ",
     "DownloadUrl2": "https://cloud.189.cn/t/IjMnMrVJviIj",
-    "UpdateDate": ""
+    "UpdateDate": "20261120"
+  },
+  {
+    "GameCode": "S0399",
+    "Password": "947032",
+    "ChineseName": "使命召唤2 大红一师",
+    "EnglishName": "Call of Duty 2: Big Red One",
+    "Size": "3.8 GB",
+    "GameVersion": "v20261120",
+    "DownloadUrl1": "https://pan.baidu.com/s/10T09D1W2T3FE1JLwl33mlA",
+    "DownloadUrl2": "https://cloud.189.cn/t/mE3E7zqaMvau",
+    "UpdateDate": "20261120"
+  },
+  {
+    "GameCode": "S0400",
+    "Password": "701812",
+    "ChineseName": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
+    "EnglishName": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
+    "Size": "2 GB",
+    "GameVersion": "Build26661823",
+    "DownloadUrl1": "https://pan.baidu.com/s/1a04-vYER45RCSRl_8Bw8UQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/vQfaMb3QvyUf",
+    "UpdateDate": "20261120"
+  },
+  {
+    "GameCode": "S0401",
+    "Password": "855054",
+    "ChineseName": "STUNTBOOST",
+    "EnglishName": "STUNTBOOST",
+    "Size": "5.9 GB",
+    "GameVersion": "v1.1.0.6",
+    "DownloadUrl1": "https://pan.baidu.com/s/11m1kCpm8yoUIv4I_DoXh6w",
+    "DownloadUrl2": "https://cloud.189.cn/t/aya6bqNnMZv2",
+    "UpdateDate": "20261122"
+  },
+  {
+    "GameCode": "S0402",
+    "Password": "832552",
+    "ChineseName": "失忆症：黑暗后裔",
+    "EnglishName": "Amnesia: The Dark Descent",
+    "Size": "3.1 GB",
+    "GameVersion": "Build12590639",
+    "DownloadUrl1": "https://pan.baidu.com/s/1eSt7j1mvERC9uoa9xwcPxg",
+    "DownloadUrl2": "https://cloud.189.cn/t/ieQvUfEVJRbi",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "S0403",
+    "Password": "782791",
+    "ChineseName": "Scarlet Hollow",
+    "EnglishName": "Scarlet Hollow",
+    "Size": "9.7 GB",
+    "GameVersion": "Build25889443",
+    "DownloadUrl1": "https://pan.baidu.com/s/1LXavnen7ec0hrYITvIdeYg",
+    "DownloadUrl2": "https://cloud.189.cn/t/zMfy6fYvMJvq",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "S0404",
+    "Password": "911410",
+    "ChineseName": "神奇青蛙",
+    "EnglishName": "Amazing Frog?",
+    "Size": "11.1 GB",
+    "GameVersion": "Build26483516",
+    "DownloadUrl1": "https://pan.baidu.com/s/1l-0Ohkthn0pMlfUh5rG4tA",
+    "DownloadUrl2": "https://cloud.189.cn/t/3eQZ7vRZzY3q",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "S0405",
+    "Password": "690851",
+    "ChineseName": "生存日志",
+    "EnglishName": "Survival Log",
+    "Size": "5.8 GB",
+    "GameVersion": "v1.1.21671",
+    "DownloadUrl1": "https://pan.baidu.com/s/10Mjd-KxZJHjhJZDuehCvfQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/rMR7NfYVzuqa",
+    "UpdateDate": "20261125"
+  },
+  {
+    "GameCode": "S0406",
+    "Password": "892466",
+    "ChineseName": "SHRED A BILLION",
+    "EnglishName": "SHRED A BILLION",
+    "Size": "1 GB",
+    "GameVersion": "v1.0.26",
+    "DownloadUrl1": "https://pan.baidu.com/s/1ULF1FcASVeeuBbHdF0DsDA",
+    "DownloadUrl2": "https://cloud.189.cn/t/AzaY3qVbmaEv",
+    "UpdateDate": "20261125"
+  },
+  {
+    "GameCode": "S0407",
+    "Password": "892006",
+    "ChineseName": "杀软幸存者 2003 专业版",
+    "EnglishName": "Antivirus Survivors 2003 Professional",
+    "Size": "256 MB",
+    "GameVersion": "Build26733700",
+    "DownloadUrl1": "https://pan.baidu.com/s/1lPgYp8AGG_lwF-z0yknf9g",
+    "DownloadUrl2": "https://cloud.189.cn/t/a2mYzurENbM3",
+    "UpdateDate": "20261126"
+  },
+  {
+    "GameCode": "S0408",
+    "Password": "746278",
+    "ChineseName": "拾光修复",
+    "EnglishName": "Reshine",
+    "Size": "5.9 GB",
+    "GameVersion": "v20261127",
+    "DownloadUrl1": "https://pan.baidu.com/s/1ekZZ7NLmbzs84O9mbz0XEw",
+    "DownloadUrl2": "https://cloud.189.cn/t/ErURNnb22E7b",
+    "UpdateDate": "20261127"
+  },
+  {
+    "GameCode": "S0409",
+    "Password": "006977",
+    "ChineseName": "Scarecrow: 90s Crime Story",
+    "EnglishName": "Scarecrow: 90s Crime Story",
+    "Size": "1 GB",
+    "GameVersion": "Build26905739",
+    "DownloadUrl1": "https://pan.baidu.com/s/1HKh6JYSXjU2exG05NGE_-A",
+    "DownloadUrl2": "https://cloud.189.cn/t/zIFJzar6b6Zj",
+    "UpdateDate": "20261127"
+  },
+  {
+    "GameCode": "S0410",
+    "Password": "419157",
+    "ChineseName": "骰之侵略者",
+    "EnglishName": "Dicevaders",
+    "Size": "2.4 GB",
+    "GameVersion": "v1.1",
+    "DownloadUrl1": "https://pan.baidu.com/s/1bSfQHWckENxTse9MbbDy9w",
+    "DownloadUrl2": "https://cloud.189.cn/t/qeAnemZbUzqi",
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "S3001",
@@ -41237,6 +41624,17 @@
     "UpdateDate": "20261117"
   },
   {
+    "GameCode": "S5062",
+    "Password": "426924",
+    "ChineseName": "塞壬之井2",
+    "EnglishName": "Siren's Well 2",
+    "Size": "32 GB",
+    "GameVersion": "Build26857030",
+    "DownloadUrl1": "https://pan.baidu.com/s/1rtBqDFnXTN6rwZk16dXuRA",
+    "DownloadUrl2": "https://cloud.189.cn/t/ZFJV3iyIfeay",
+    "UpdateDate": "20261128"
+  },
+  {
     "GameCode": "S8001",
     "Password": "215558",
     "ChineseName": "3dMax合集/3dsMAX/3DStudioMax",
@@ -41308,10 +41706,10 @@
     "ChineseName": "铁拳8",
     "EnglishName": "TEKKEN 8",
     "Size": "126GB",
-    "GameVersion": "Build25221600",
+    "GameVersion": "v3.03.02",
     "DownloadUrl1": "https://pan.baidu.com/s/1-KCpvf3FqcIbW_p1Ydzf0g",
     "DownloadUrl2": "https://cloud.189.cn/t/yiUBzyfEryUf",
-    "UpdateDate": "20261029"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "T0002",
@@ -41451,10 +41849,10 @@
     "ChineseName": "泰拉瑞亚",
     "EnglishName": "Terraria",
     "Size": "700MB",
-    "GameVersion": "v1.4.5.7",
+    "GameVersion": "v1.4.6.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1wNLsPjyb9ldkdjnMO88KFQ",
     "DownloadUrl2": "https://cloud.189.cn/t/iAnQNv2qyMv2",
-    "UpdateDate": "20260820"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "T0014",
@@ -41484,10 +41882,10 @@
     "ChineseName": "太阳帝国的原罪2",
     "EnglishName": "Sins of a Solar Empire II",
     "Size": "29.5 GB",
-    "GameVersion": "v2.1.2",
+    "GameVersion": "v2.20.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1Kntg79FdvaVen18QCjxZZQ",
     "DownloadUrl2": "https://cloud.189.cn/t/auaq22RFfayq",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "T0016",
@@ -41539,10 +41937,10 @@
     "ChineseName": "太空工程师",
     "EnglishName": "Space Engineers",
     "Size": "41GB",
-    "GameVersion": "v1.210.011",
+    "GameVersion": "v1.211.018",
     "DownloadUrl1": "https://pan.baidu.com/s/1gdfeqasYieDVcvQiL-taAA",
     "DownloadUrl2": "https://cloud.189.cn/t/MNfIVbqQZfUr",
-    "UpdateDate": "20260730"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "T0020",
@@ -42296,12 +42694,12 @@
     "GameCode": "T0095",
     "Password": "612870",
     "ChineseName": "TEVI",
-    "EnglishName": "",
-    "Size": "7GB",
-    "GameVersion": "v20260626",
+    "EnglishName": "TEVI",
+    "Size": "4.6 GB",
+    "GameVersion": "Build26941669",
     "DownloadUrl1": "https://pan.baidu.com/s/1WoinoWF4h1lvI2rcIMrDvw",
     "DownloadUrl2": "https://cloud.189.cn/t/Nr2qMrmERZzy",
-    "UpdateDate": "20260626"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "T0096",
@@ -42507,10 +42905,10 @@
     "ChineseName": "太鼓之达人 咚咚雷音祭",
     "EnglishName": "Taiko no Tatsujin: Rhythm Festival",
     "Size": "4GB",
-    "GameVersion": "v3.3.0",
+    "GameVersion": "v4.0.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1zzInNsG_WEqh_bHoKPtVQQ",
     "DownloadUrl2": "https://cloud.189.cn/t/eINFRfuQjaUv",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "T0121",
@@ -42749,10 +43147,10 @@
     "ChineseName": "特遣舰队指挥官",
     "EnglishName": "Task Force Admiral - Vol.1: American Carrier Battles",
     "Size": "10GB",
-    "GameVersion": "Build26163576",
+    "GameVersion": "Build26813603",
     "DownloadUrl1": "https://pan.baidu.com/s/1ppcNE7QSYqZ4PmE2TBXzwg",
     "DownloadUrl2": "https://cloud.189.cn/t/JRvq2mE3Qrq2",
-    "UpdateDate": "20261025"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "T0143",
@@ -42910,14 +43308,14 @@
   },
   {
     "GameCode": "T0157",
-    "Password": "",
-    "ChineseName": "太阳朋克：浮岛家园",
-    "EnglishName": "Solarpunk™",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1Tdgue1a3vvo5YagVP80ZAA",
+    "Password": "562080",
+    "ChineseName": "塔罗斯的法则",
+    "EnglishName": "The Talos Principle",
+    "Size": "7.2 GB",
+    "GameVersion": "v440323",
+    "DownloadUrl1": "https://pan.baidu.com/s/1sq63sh75S7t_o4adHMPtIw",
     "DownloadUrl2": "https://cloud.189.cn/t/36zqa27RZrEr",
-    "UpdateDate": ""
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "T0158",
@@ -42980,10 +43378,10 @@
     "ChineseName": "脱衣麻将 超真实麻将 Venus Returns",
     "EnglishName": "Stripjong - Super Real Mahjong Venus Returns",
     "Size": "2.9 GB",
-    "GameVersion": "v1.0.5",
+    "GameVersion": "v1.0.7",
     "DownloadUrl1": "https://pan.baidu.com/s/14Hs4bQ_LKZqHT0aYKJK9aw",
     "DownloadUrl2": "https://cloud.189.cn/t/QZbeYjA3iaua",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "T0164",
@@ -43116,6 +43514,28 @@
     "DownloadUrl1": "https://pan.baidu.com/s/16wruhcxhm07sgp_OpyRdVQ",
     "DownloadUrl2": "https://cloud.189.cn/t/QNrM7ryEn26z",
     "UpdateDate": "20261118"
+  },
+  {
+    "GameCode": "T0176",
+    "Password": "482502",
+    "ChineseName": "铁匠大师",
+    "EnglishName": "Blacksmith Master",
+    "Size": "2 GB",
+    "GameVersion": "v20261120",
+    "DownloadUrl1": "https://pan.baidu.com/s/1JNphkzuv961UZJMTXtes1g",
+    "DownloadUrl2": "https://cloud.189.cn/t/m2muArrUZNJf",
+    "UpdateDate": "20261120"
+  },
+  {
+    "GameCode": "T0177",
+    "Password": "337670",
+    "ChineseName": "Titanium Court",
+    "EnglishName": "Titanium Court",
+    "Size": "1.8 GB",
+    "GameVersion": "v1805",
+    "DownloadUrl1": "https://pan.baidu.com/s/1WtRq-0y-HEfJiRLSDaPItg",
+    "DownloadUrl2": "https://cloud.189.cn/t/e2yuaqryeyQv",
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "T3002",
@@ -43757,14 +44177,14 @@
   },
   {
     "GameCode": "V0006",
-    "Password": "",
+    "Password": "826239",
     "ChineseName": "VHOLUME",
     "EnglishName": "VHOLUME",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1rG66ca6BQCt56o8P7zMkxw",
+    "Size": "6.4 GB",
+    "GameVersion": "Build26877153",
+    "DownloadUrl1": "https://pan.baidu.com/s/1dzNRI61xMNM_lC5mw9NrNQ",
     "DownloadUrl2": "https://cloud.189.cn/t/z6fAV3a2yiqa",
-    "UpdateDate": ""
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "V0007",
@@ -43838,10 +44258,10 @@
     "ChineseName": "巫师3 狂猎 重制版",
     "EnglishName": "The Witcher 3: Wild Hunt - Remastered",
     "Size": "65.8 GB",
-    "GameVersion": "v5.01c",
+    "GameVersion": "v5.02",
     "DownloadUrl1": "https://pan.baidu.com/s/160AWMaQtF9ArqYikEt-ODg",
     "DownloadUrl2": "https://cloud.189.cn/t/nIJjeufuQbUb",
-    "UpdateDate": "20261030"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "W0001A",
@@ -43871,10 +44291,10 @@
     "ChineseName": "文明6",
     "EnglishName": "Sid Meier's Civilization VI",
     "Size": "28 GB",
-    "GameVersion": "v1.0.12.72",
+    "GameVersion": "v1.0.12.74",
     "DownloadUrl1": "https://pan.baidu.com/s/1rCntzhuKpS5GAaAWyqoCCg",
     "DownloadUrl2": "https://cloud.189.cn/t/EbQz6zv2YnEr",
-    "UpdateDate": "20261110"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "W0003",
@@ -44168,10 +44588,10 @@
     "ChineseName": "王国风云3",
     "EnglishName": "Crusader Kings III",
     "Size": "20GB",
-    "GameVersion": "v20261118",
+    "GameVersion": "v1.21.0.3",
     "DownloadUrl1": "https://pan.baidu.com/s/1auBPoZcEJrqXRmxByiASnA",
     "DownloadUrl2": "https://cloud.189.cn/t/imQvIfANZzia",
-    "UpdateDate": "20261118"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "W0021",
@@ -44472,14 +44892,14 @@
   },
   {
     "GameCode": "W0040",
-    "Password": "358774",
+    "Password": "971317",
     "ChineseName": "王国与城堡",
     "EnglishName": "Kingdoms and Castles",
     "Size": "1.2GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "Build26854949",
     "DownloadUrl1": "https://pan.baidu.com/s/1FuKPFJgTZ2oPNzatMQr-MA",
     "DownloadUrl2": "https://cloud.189.cn/t/ERJfA3YFBNN3",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "W0041",
@@ -44784,10 +45204,10 @@
     "ChineseName": "维拉克塔尔",
     "EnglishName": "Viractal: Will You Trust Your Party?",
     "Size": "3GB",
-    "GameVersion": "v1.4.5",
+    "GameVersion": "v1.5.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1gIw2n5jLB0xMqeSSO7e2aw",
     "DownloadUrl2": "https://cloud.189.cn/t/eI7BVjnyqU7j",
-    "UpdateDate": "20260913"
+    "UpdateDate": "20261123"
   },
   {
     "GameCode": "W0067",
@@ -44916,10 +45336,10 @@
     "ChineseName": "瓦尔海姆：英灵神殿",
     "EnglishName": "Valheim",
     "Size": "4.9 GB",
-    "GameVersion": "v1.0.17",
+    "GameVersion": "Build26870846",
     "DownloadUrl1": "https://pan.baidu.com/s/12ELGgSJjk4U1zvc5_rhFYQ",
     "DownloadUrl2": "https://cloud.189.cn/t/UJfQna73uu2e",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "W0078",
@@ -45279,10 +45699,10 @@
     "ChineseName": "无感染区",
     "EnglishName": "Infection Free Zone",
     "Size": "7GB",
-    "GameVersion": "v20261015",
+    "GameVersion": "v20261124",
     "DownloadUrl1": "https://pan.baidu.com/s/17Ft2z82SqcFGaSKDQNrjJA",
     "DownloadUrl2": "https://cloud.189.cn/t/qeyiA3YRNZ32",
-    "UpdateDate": "20261015"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "W0119",
@@ -45495,14 +45915,14 @@
   },
   {
     "GameCode": "W0138",
-    "Password": "652002",
+    "Password": "069097",
     "ChineseName": "武林求生",
     "EnglishName": "Karate Survivor",
     "Size": "2GB",
-    "GameVersion": "v1.0.0.199",
+    "GameVersion": "v1.2.1.294",
     "DownloadUrl1": "https://pan.baidu.com/s/1k2isI1DE0UWyOc0C1jzQ6g",
     "DownloadUrl2": "https://cloud.189.cn/t/vuYJNrFvYJBz",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "W0139",
@@ -45873,10 +46293,10 @@
     "ChineseName": "无与伦比",
     "EnglishName": "UNBEATABLE",
     "Size": "35GB",
-    "GameVersion": "Build25631423",
+    "GameVersion": "v2.6.0",
     "DownloadUrl1": "https://pan.baidu.com/s/13THhk5j9ZHcMVn2P_lJBmQ",
     "DownloadUrl2": "https://cloud.189.cn/t/IniUZfJFFj6j",
-    "UpdateDate": "20261021"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "W0173",
@@ -46071,10 +46491,10 @@
     "ChineseName": "无人机模拟器",
     "EnglishName": "Liftoff: FPV Drone Racing",
     "Size": "25GB",
-    "GameVersion": "v1.7.6",
+    "GameVersion": "v1.7.8",
     "DownloadUrl1": "https://pan.baidu.com/s/1OqTHqzVZYihoDTtfazobdg",
     "DownloadUrl2": "https://cloud.189.cn/t/Qny6Rn6raqu2",
-    "UpdateDate": "20261007"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "W0191",
@@ -46203,10 +46623,10 @@
     "ChineseName": "瓦格鲁斯 万壑之地",
     "EnglishName": "Vagrus - The Riven Realms",
     "Size": "6 GB",
-    "GameVersion": "v1.3100811g",
-    "DownloadUrl1": "https://pan.baidu.com/s/1MMkrO7AvsvcpSMepkLRM5Q",
+    "GameVersion": "v1.4501118j",
+    "DownloadUrl1": "https://pan.baidu.com/s/16-OTpV7DgOSTYAIiOKx0JQ",
     "DownloadUrl2": "https://cloud.189.cn/t/6FfyieZvuIRv",
-    "UpdateDate": "20260828"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "W0203",
@@ -46280,10 +46700,10 @@
     "ChineseName": "伪英雄",
     "EnglishName": "False Hero",
     "Size": "12 GB",
-    "GameVersion": "Build26308967",
+    "GameVersion": "v26.10.3",
     "DownloadUrl1": "https://pan.baidu.com/s/1a6VhWkMp0C26St1VfC_mPA",
     "DownloadUrl2": "https://cloud.189.cn/t/zUJ7Vz3aYBn2",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "W0210",
@@ -46324,10 +46744,10 @@
     "ChineseName": "我是你的野兽",
     "EnglishName": "I Am Your Beast",
     "Size": "3 GB",
-    "GameVersion": "v2026.43.a",
+    "GameVersion": "v2026.47.b",
     "DownloadUrl1": "https://pan.baidu.com/s/1XV5hPYOe9sgcovxnmWMMbA",
     "DownloadUrl2": "https://cloud.189.cn/t/AN7jUzj6F3qm",
-    "UpdateDate": "20261021"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "W0214",
@@ -46346,10 +46766,10 @@
     "ChineseName": "瘟疫2",
     "EnglishName": "Pathologic 2",
     "Size": "20.1 GB",
-    "GameVersion": "Build26216564",
+    "GameVersion": "v31648",
     "DownloadUrl1": "https://pan.baidu.com/s/18as34IT6cfZZKy2WV8GB5Q",
     "DownloadUrl2": "https://cloud.189.cn/t/MfYfuueAn6Vz",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "W0216",
@@ -46361,6 +46781,39 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1dRFovHsOUfeAJXAH9oHuJg",
     "DownloadUrl2": "https://cloud.189.cn/t/7Nry6nqaqU7v",
     "UpdateDate": "20261110"
+  },
+  {
+    "GameCode": "W0217",
+    "Password": "508319",
+    "ChineseName": "玩偶之巢",
+    "EnglishName": "Dolls Nest",
+    "Size": "13.6 GB",
+    "GameVersion": "v1.3.2",
+    "DownloadUrl1": "https://pan.baidu.com/s/1XsItO5LAWmmQquBVpb4TCQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/Nv2Uva2AbAzi",
+    "UpdateDate": "20261123"
+  },
+  {
+    "GameCode": "W0218",
+    "Password": "614238",
+    "ChineseName": "Wrench",
+    "EnglishName": "Wrench",
+    "Size": "13.4 GB",
+    "GameVersion": "Build23596656",
+    "DownloadUrl1": "https://pan.baidu.com/s/1wfhs9_0-uLAN52_WTKU4VA",
+    "DownloadUrl2": "https://cloud.189.cn/t/yQvYVzV3aI7f",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "W0219",
+    "Password": "953856",
+    "ChineseName": "王国保卫战 6：新启程",
+    "EnglishName": "Kingdom Rush 6: Genesis TD",
+    "Size": "3 GB",
+    "GameVersion": "v2.00.022",
+    "DownloadUrl1": "https://pan.baidu.com/s/1RSov1wSAqDgtPtnmNOOq-g",
+    "DownloadUrl2": "https://cloud.189.cn/t/YZreQjv2qA3e",
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "W3001",
@@ -47072,10 +47525,10 @@
     "ChineseName": "星际裂变",
     "EnglishName": "StarRupture",
     "Size": "45GB",
-    "GameVersion": "v0.3.5.127004_s",
+    "GameVersion": "v0.4.0.130045_s",
     "DownloadUrl1": "https://pan.baidu.com/s/1AYPSi9mu626k6evdsh6U6Q",
     "DownloadUrl2": "https://cloud.189.cn/t/e6RJB3feQvuu",
-    "UpdateDate": "20261005"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "X0014",
@@ -47277,14 +47730,14 @@
   },
   {
     "GameCode": "X0030",
-    "Password": "741557",
+    "Password": "886953",
     "ChineseName": "星辰沙海",
     "EnglishName": "Starsand",
-    "Size": "4.5GB",
-    "GameVersion": "v1.0.1",
+    "Size": "7.5 GB",
+    "GameVersion": "Build26811809",
     "DownloadUrl1": "https://pan.baidu.com/s/12op83fLXFSWSyFaChd0N8Q",
     "DownloadUrl2": "https://cloud.189.cn/t/vyaQvqrUzm63",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "X0031",
@@ -47321,14 +47774,14 @@
   },
   {
     "GameCode": "X0034",
-    "Password": "963565",
+    "Password": "990329",
     "ChineseName": "先祖：人类奥德赛",
     "EnglishName": "Ancestors: The Humankind Odyssey",
     "Size": "9GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "v1.4.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1SseXktsLDSDxXxojKhpS1w",
-    "DownloadUrl2": "",
-    "UpdateDate": "20250101"
+    "DownloadUrl2": "https://cloud.189.cn/t/ZvIR3uIF3yeq",
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "X0035",
@@ -47988,7 +48441,7 @@
     "GameVersion": "",
     "DownloadUrl1": "https://pan.baidu.com/s/1EGYkBORKMzcgwgJ858uuQA",
     "DownloadUrl2": "https://cloud.189.cn/t/JnqYJfqeAv6n",
-    "UpdateDate": ""
+    "UpdateDate": "20250101"
   },
   {
     "GameCode": "X0091",
@@ -48238,10 +48691,10 @@
     "ChineseName": "凶影疑云",
     "EnglishName": "Shadows of Doubt",
     "Size": "2.1 GB",
-    "GameVersion": "v20260821",
+    "GameVersion": "Build26483926",
     "DownloadUrl1": "https://pan.baidu.com/s/1J2ZLzMYFofxviw5HgN4cVw",
     "DownloadUrl2": "https://cloud.189.cn/t/ERzuAvfueAri",
-    "UpdateDate": "20260821"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "X0114",
@@ -48707,36 +49160,36 @@
   },
   {
     "GameCode": "X0162",
-    "Password": "652255",
+    "Password": "660372",
     "ChineseName": "侠盗猎车手3重制版",
-    "EnglishName": "Grand Theft Auto III – The Definitive Edition",
+    "EnglishName": "Grand Theft Auto III - The Definitive Edition",
     "Size": "5GB",
-    "GameVersion": "v1.112.48699928",
+    "GameVersion": "v1.113.49697469",
     "DownloadUrl1": "https://pan.baidu.com/s/1fGu1tnclx9pkzanTieF-xw",
     "DownloadUrl2": "https://cloud.189.cn/t/U7NNN3YjAzau",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "X0163",
-    "Password": "995441",
+    "Password": "706424",
     "ChineseName": "侠盗猎车手 罪恶都市重制版",
-    "EnglishName": "Grand Theft Auto: Vice City – The Definitive Edition",
+    "EnglishName": "Grand Theft Auto: Vice City - The Definitive Edition",
     "Size": "10GB",
-    "GameVersion": "v1.112.48699928",
+    "GameVersion": "v1.113.49697469",
     "DownloadUrl1": "https://pan.baidu.com/s/1dSUpRoK0jjETmC7HxrouZA",
     "DownloadUrl2": "https://cloud.189.cn/t/7VBZFvv222iy",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "X0164",
-    "Password": "545522",
+    "Password": "077932",
     "ChineseName": "侠盗猎车手 圣安地列斯重制版",
-    "EnglishName": "Grand Theft Auto: San Andreas – The Definitive Edition",
+    "EnglishName": "Grand Theft Auto: San Andreas - The Definitive Edition",
     "Size": "19GB",
-    "GameVersion": "v1.112.48699928",
+    "GameVersion": "v1.113.49697469",
     "DownloadUrl1": "https://pan.baidu.com/s/1aLGiTZ51uILS5nGGqXU-TA",
     "DownloadUrl2": "https://cloud.189.cn/t/IBnuQjIJNrqe",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "X0165",
@@ -48997,10 +49450,10 @@
     "ChineseName": "消防模拟 火苗燃动",
     "EnglishName": "Firefighting Simulator: Ignite",
     "Size": "30 GB",
-    "GameVersion": "v1.0070.35427.105922",
+    "GameVersion": "v1.0072",
     "DownloadUrl1": "https://pan.baidu.com/s/1bgwgOtCOWWzqZAY08R4d3g",
     "DownloadUrl2": "https://cloud.189.cn/t/nMbaU37fAvA3",
-    "UpdateDate": "20260920"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "X0192",
@@ -49041,10 +49494,10 @@
     "ChineseName": "小小梦魇3",
     "EnglishName": "Little Nightmares III",
     "Size": "16.9 GB",
-    "GameVersion": "v20260930",
+    "GameVersion": "v20261127",
     "DownloadUrl1": "https://pan.baidu.com/s/12YPL9qUYPL6kinn-cmdkVA",
     "DownloadUrl2": "https://cloud.189.cn/t/UnaIZbiMRFbm",
-    "UpdateDate": "20260930"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "X0196",
@@ -49171,12 +49624,12 @@
     "GameCode": "X0207",
     "Password": "502531",
     "ChineseName": "夏日美女：欧巴请和我恋爱吧！",
-    "EnglishName": "Summer’s Heartbeat",
+    "EnglishName": "Summer's Heartbeat",
     "Size": "40GB",
-    "GameVersion": "v20260611",
-    "DownloadUrl1": "https://pan.baidu.com/s/1GRywHIkSdN9sD2XvegV20A",
+    "GameVersion": "Build25619775",
+    "DownloadUrl1": "https://pan.baidu.com/s/1m11ysz8zTubUfsvelYpQGQ",
     "DownloadUrl2": "https://cloud.189.cn/t/f2m6raEZrIBv",
-    "UpdateDate": "20260611"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "X0208",
@@ -49381,11 +49834,11 @@
     "Password": "351698",
     "ChineseName": "修道院红修女的遗产",
     "EnglishName": "Remothered: Red Nun's Legacy",
-    "Size": "50 GB",
-    "GameVersion": "v20261028",
+    "Size": "41.5 GB",
+    "GameVersion": "v95259",
     "DownloadUrl1": "https://pan.baidu.com/s/1657Mmu_9Sr-EuarkZsocQw",
     "DownloadUrl2": "https://cloud.189.cn/t/iYVRfyBr6zUv",
-    "UpdateDate": "20261028"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "X0227",
@@ -49419,6 +49872,39 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1CHnZWNByWuUcR8J8CCKDCg",
     "DownloadUrl2": "https://cloud.189.cn/t/vyMrIrZnEJne",
     "UpdateDate": "20261114"
+  },
+  {
+    "GameCode": "X0230",
+    "Password": "025139",
+    "ChineseName": "瞎闹猎车手",
+    "EnglishName": "Tiny Terry's Turbo Trip",
+    "Size": "2.7 GB",
+    "GameVersion": "v1.925.2317",
+    "DownloadUrl1": "https://pan.baidu.com/s/1s2b44nFhpjuMNEFdi8H2Bw",
+    "DownloadUrl2": "https://cloud.189.cn/t/v2yIVb2mauau",
+    "UpdateDate": "20261121"
+  },
+  {
+    "GameCode": "X0231",
+    "Password": "596914",
+    "ChineseName": "吸吸吸有限公司",
+    "EnglishName": "Sludgineers",
+    "Size": "1 GB",
+    "GameVersion": "v1.01.00",
+    "DownloadUrl1": "https://pan.baidu.com/s/1AQvcQZaKjx8lvq2Zf1vAEw",
+    "DownloadUrl2": "https://cloud.189.cn/t/rEzEneja2EJb",
+    "UpdateDate": "20261127"
+  },
+  {
+    "GameCode": "X0232",
+    "Password": "798420",
+    "ChineseName": "削土豆模拟器",
+    "EnglishName": "Potato Please",
+    "Size": "2 GB",
+    "GameVersion": "v1.0.4",
+    "DownloadUrl1": "https://pan.baidu.com/s/1rGvrZE5HSCjcgRNkW7RF-Q",
+    "DownloadUrl2": "https://cloud.189.cn/t/2uauEj6Fvyuu",
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "X3001",
@@ -50147,6 +50633,28 @@
     "UpdateDate": "20261106"
   },
   {
+    "GameCode": "X5054",
+    "Password": "086147",
+    "ChineseName": "虚妄爱丽丝 -岐梦重缘-",
+    "EnglishName": "The False Alice -Retold Tale-",
+    "Size": "5.6 GB",
+    "GameVersion": "v20261128",
+    "DownloadUrl1": "https://pan.baidu.com/s/1Ur7jiwt5z4Spc6OCV1SRPA",
+    "DownloadUrl2": "https://cloud.189.cn/t/AfMzEzJ3MrAb",
+    "UpdateDate": "20261128"
+  },
+  {
+    "GameCode": "X5055",
+    "Password": "101436",
+    "ChineseName": "小千草的少女生活纪录簿",
+    "EnglishName": "Chigusa's Diary",
+    "Size": "129 MB",
+    "GameVersion": "Build26611511",
+    "DownloadUrl1": "https://pan.baidu.com/s/1DO0YsfF75hX2VFk_jdzWtw",
+    "DownloadUrl2": "https://cloud.189.cn/t/zYzANjVzMr2m",
+    "UpdateDate": "20261128"
+  },
+  {
     "GameCode": "Y.DMDY002",
     "Password": "326555",
     "ChineseName": "勇者斗恶龙：你的故事",
@@ -50306,10 +50814,10 @@
     "ChineseName": "英雄连3",
     "EnglishName": "Company of Heroes 3",
     "Size": "32.3 GB",
-    "GameVersion": "v2.5.5.50049",
+    "GameVersion": "v20261127",
     "DownloadUrl1": "https://pan.baidu.com/s/1734Br2Yr-DQQeDPU-wztzg",
     "DownloadUrl2": "https://cloud.189.cn/t/YNzyqiMzMjMb",
-    "UpdateDate": "20260911"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "Y0005",
@@ -50755,12 +51263,12 @@
     "GameCode": "Y0023",
     "Password": "026287",
     "ChineseName": "以撒的结合",
-    "EnglishName": "The Binding of Isaac: Repentance",
+    "EnglishName": "The Binding of Isaac: Rebirth",
     "Size": "2GB",
-    "GameVersion": "v1.7.9c",
+    "GameVersion": "v1.9.7.19",
     "DownloadUrl1": "https://pan.baidu.com/s/117oYhSzUgbXP9dS-7K9YuQ",
     "DownloadUrl2": "https://cloud.189.cn/t/MZNjMbaIN3Qj",
-    "UpdateDate": "20250205"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "Y0024",
@@ -51175,10 +51683,10 @@
     "ChineseName": "元素之力 重铸",
     "EnglishName": "Elemental: Reforged",
     "Size": "13GB",
-    "GameVersion": "v1.4",
+    "GameVersion": "v1.6",
     "DownloadUrl1": "https://pan.baidu.com/s/1Ntvx_dY-YsePBuAaOon4xw",
     "DownloadUrl2": "https://cloud.189.cn/t/6Rjqiazmqume",
-    "UpdateDate": "20260924"
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "Y0060",
@@ -51329,10 +51837,10 @@
     "ChineseName": "异星工厂",
     "EnglishName": "Factorio",
     "Size": "5.9 GB",
-    "GameVersion": "v2.1.24",
+    "GameVersion": "v2.1.25",
     "DownloadUrl1": "https://pan.baidu.com/s/1lHe30yBp6RTZhkt0JEWGTQ",
     "DownloadUrl2": "https://cloud.189.cn/t/BjIz6vYbUfAr",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Y0074",
@@ -51956,10 +52464,10 @@
     "ChineseName": "遥遥西土",
     "EnglishName": "Far Far West",
     "Size": "6.6 GB",
-    "GameVersion": "v20260828",
-    "DownloadUrl1": "https://pan.baidu.com/s/16zfyIG0v8OVrJt2OXJH7RQ",
+    "GameVersion": "Build26708584",
+    "DownloadUrl1": "https://pan.baidu.com/s/1mvG0yMmhr-aMs9gZA9aKIw",
     "DownloadUrl2": "https://cloud.189.cn/t/ea26biZzU3qe",
-    "UpdateDate": "20260828"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Y0127",
@@ -52275,10 +52783,10 @@
     "ChineseName": "银河文明4超新星",
     "EnglishName": "Galactic Civilizations IV",
     "Size": "31GB",
-    "GameVersion": "v20261013",
+    "GameVersion": "v4.3",
     "DownloadUrl1": "https://pan.baidu.com/s/1kRIOr-qnDUIGUKf0z3QzjQ",
     "DownloadUrl2": "https://cloud.189.cn/t/26rmEjNJj2Ev",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Y0155",
@@ -52304,14 +52812,14 @@
   },
   {
     "GameCode": "Y0157",
-    "Password": "121000",
+    "Password": "151658",
     "ChineseName": "异星铁路",
-    "EnglishName": "Railgrade",
+    "EnglishName": "RAILGRADE",
     "Size": "4GB",
-    "GameVersion": "v4.8.43.1",
+    "GameVersion": "v8.1.64.1",
     "DownloadUrl1": "https://pan.baidu.com/s/19Ew_wgPHGwJWkmY7jSp7IQ",
     "DownloadUrl2": "https://cloud.189.cn/t/3eMjmuNryEZ3",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Y0158",
@@ -52392,14 +52900,14 @@
   },
   {
     "GameCode": "Y0171",
-    "Password": "215477",
+    "Password": "674846",
     "ChineseName": "幽灵诡计 幻影侦探",
     "EnglishName": "Ghost Trick: Phantom Detective",
     "Size": "6GB",
-    "GameVersion": "Build.11038113",
+    "GameVersion": "Build11038113",
     "DownloadUrl1": "https://pan.baidu.com/s/1o6hbSa4OIq1SWAJ1THuzwA",
     "DownloadUrl2": "https://cloud.189.cn/t/fm6Z3in2e63i",
-    "UpdateDate": "20250101"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Y0172",
@@ -52539,10 +53047,10 @@
     "ChineseName": "一起玩农场2",
     "EnglishName": "Farm Together 2",
     "Size": "2GB",
-    "GameVersion": "v350",
+    "GameVersion": "v20261123",
     "DownloadUrl1": "https://pan.baidu.com/s/1XfomDG96q8wRq9yqvqwzGA",
     "DownloadUrl2": "https://cloud.189.cn/t/zA3iYrAFRfeu",
-    "UpdateDate": "20261018"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Y0192",
@@ -52615,11 +53123,11 @@
     "Password": "688659",
     "ChineseName": "永恒之柱",
     "EnglishName": "Pillars of Eternity",
-    "Size": "45.6 GB",
-    "GameVersion": "v3.9.5.89801",
+    "Size": "30.8 GB",
+    "GameVersion": "v3.10.0.90434",
     "DownloadUrl1": "https://pan.baidu.com/s/13kXnQrEfV1jry1hjOPa2lg",
     "DownloadUrl2": "https://cloud.189.cn/t/i2EBZnuYRzuu",
-    "UpdateDate": "20260707"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "Y0199",
@@ -52825,10 +53333,10 @@
     "ChineseName": "伊甸园工匠",
     "EnglishName": "Eden Crafters",
     "Size": "5.4 GB",
-    "GameVersion": "v1.1g",
+    "GameVersion": "v1.11",
     "DownloadUrl1": "https://pan.baidu.com/s/10k3Nog6XwkZPKx96GUrEiw",
     "DownloadUrl2": "https://cloud.189.cn/t/RBJZruYNnyqa",
-    "UpdateDate": "20261013"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "Y0219",
@@ -53276,10 +53784,10 @@
     "ChineseName": "夜勤人2 无尽宝库",
     "EnglishName": "Moonlighter 2: The Endless Vault",
     "Size": "5.5 GB",
-    "GameVersion": "v20260903",
+    "GameVersion": "v1.1.0.4",
     "DownloadUrl1": "https://pan.baidu.com/s/1TZ-ZuMsxUpUFmNbnclb6Jg",
     "DownloadUrl2": "https://cloud.189.cn/t/r6fQ7fYBRNVf",
-    "UpdateDate": "20260903"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Y0263",
@@ -53386,10 +53894,10 @@
     "ChineseName": "忆蚀",
     "EnglishName": "Subliminal",
     "Size": "20GB",
-    "GameVersion": "v1.0.9",
+    "GameVersion": "v1.0.9.2",
     "DownloadUrl1": "https://pan.baidu.com/s/1MqQ5YzuWjJ5RNciaKIRi-A",
     "DownloadUrl2": "https://cloud.189.cn/t/Q3uqIrNFJBny",
-    "UpdateDate": "20261020"
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "Y0273",
@@ -53496,10 +54004,10 @@
     "ChineseName": "月光岭物语",
     "EnglishName": "Moonlight Peaks",
     "Size": "12.9 GB",
-    "GameVersion": "v1.3.9_40",
+    "GameVersion": "v1.3.9",
     "DownloadUrl1": "https://pan.baidu.com/s/1fJHri1poLiH9VJJdZspaxw",
     "DownloadUrl2": "https://cloud.189.cn/t/VfieEnRvUjAz",
-    "UpdateDate": "20261007"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "Y0283",
@@ -53627,11 +54135,11 @@
     "Password": "202726",
     "ChineseName": "异形 火力精英2",
     "EnglishName": "Aliens: Fireteam Elite 2",
-    "Size": "35 GB",
-    "GameVersion": "v1.0.4",
+    "Size": "29.7 GB",
+    "GameVersion": "v1.0.6",
     "DownloadUrl1": "https://pan.baidu.com/s/17cxx2U6acLJ1qL6sMbl7vA",
     "DownloadUrl2": "https://cloud.189.cn/t/ZZru2aBjqqii",
-    "UpdateDate": "20261024"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "Y0295",
@@ -53679,13 +54187,14 @@
   },
   {
     "GameCode": "Y0299",
-    "ChineseName": "约翰·卡朋特：毒液突击队",
-    "EnglishName": "John Carpenter's Toxic Commando",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1MOztPK9drTL7jccXNJdP9w",
+    "Password": "000004",
+    "ChineseName": "宇宙机器人：搜救行动",
+    "EnglishName": "Astro Bot",
+    "Size": "150.1 GB",
+    "GameVersion": "v01.019.000",
+    "DownloadUrl1": "https://pan.baidu.com/s/1jfUqXjiRDpdD4QYQdf6rfQ",
     "DownloadUrl2": "https://cloud.189.cn/t/iQnqQjUZfA7j",
-    "UpdateDate": ""
+    "UpdateDate": "20261120"
   },
   {
     "GameCode": "Y0300",
@@ -53726,10 +54235,10 @@
     "ChineseName": "有史以来最伟大的企鹅抢劫案",
     "EnglishName": "The Greatest Penguin Heist of All Time",
     "Size": "8.9 GB",
-    "GameVersion": "v20260924",
-    "DownloadUrl1": "https://pan.baidu.com/s/10iYxq9SGJm3p0sorFSE9Vw",
+    "GameVersion": "Build26846132",
+    "DownloadUrl1": "https://pan.baidu.com/s/1jq3Do2b7BBs7jb-i_yTa-w",
     "DownloadUrl2": "https://cloud.189.cn/t/FJzmEnZzmUvu",
-    "UpdateDate": "20260927"
+    "UpdateDate": "20261126"
   },
   {
     "GameCode": "Y0304",
@@ -53858,21 +54367,21 @@
     "ChineseName": "异界揭踪",
     "EnglishName": "ANOMALITH",
     "Size": "25 GB",
-    "GameVersion": "v20261031",
+    "GameVersion": "Build26890234",
     "DownloadUrl1": "https://pan.baidu.com/s/1zLLxF-TStBq2gP_3XHtOUQ",
     "DownloadUrl2": "https://cloud.189.cn/t/VbENFvbQVBVf",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "Y0316",
-    "Password": "",
-    "ChineseName": "宇宙机器人：搜救行动",
-    "EnglishName": "Astro Bot",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "253308",
+    "ChineseName": "摇滚乐队模拟器",
+    "EnglishName": "Rock Band Simulator",
+    "Size": "2 GB",
+    "GameVersion": "v20261121",
     "DownloadUrl1": "https://pan.baidu.com/s/1uk01Tg0WFZZNGZNwnTf9cA",
     "DownloadUrl2": "https://cloud.189.cn/t/yURNNzAjyu2a",
-    "UpdateDate": ""
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Y0317",
@@ -53961,6 +54470,28 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1noJLoCGoL79XZMEgIcWd8g",
     "DownloadUrl2": "https://cloud.189.cn/t/VjuUfm22au6r",
     "UpdateDate": "20261114"
+  },
+  {
+    "GameCode": "Y0325",
+    "Password": "372785",
+    "ChineseName": "英雄萨姆",
+    "EnglishName": "Serious Sam Fusion",
+    "Size": "10 GB",
+    "GameVersion": "v20261124",
+    "DownloadUrl1": "https://pan.baidu.com/s/12g3ur5XahlG2DKQiANOHww",
+    "DownloadUrl2": "https://cloud.189.cn/t/Uzeu6rErmAbm",
+    "UpdateDate": "20261124"
+  },
+  {
+    "GameCode": "Y0326",
+    "Password": "310186",
+    "ChineseName": "渊舟蚀影",
+    "EnglishName": "DREADMOOR",
+    "Size": "7 GB",
+    "GameVersion": "Build26869195",
+    "DownloadUrl1": "https://pan.baidu.com/s/1yyZCCtqduIPFfY84qLWRow",
+    "DownloadUrl2": "https://cloud.189.cn/t/iQbuqqnmIRzm",
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "Y3001",
@@ -54155,10 +54686,10 @@
     "ChineseName": "英雄立志传 三国志",
     "EnglishName": "Heroes' Vow: Three Kingdoms",
     "Size": "9.9 GB",
-    "GameVersion": "v1.12",
+    "GameVersion": "Build26159462",
     "DownloadUrl1": "https://pan.baidu.com/s/1IrAUmW4taedVJr1NpvhjHA",
     "DownloadUrl2": "https://cloud.189.cn/t/VvmErqVZrAZj",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Y5001",
@@ -54605,11 +55136,11 @@
     "Password": "776162",
     "ChineseName": "云端牧场",
     "EnglishName": "Cloud Meadow",
-    "Size": "1GB",
-    "GameVersion": "v0.2.60b",
-    "DownloadUrl1": "https://pan.baidu.com/s/1P7K76yoKbLGsxIslkfO3bg",
+    "Size": "6 GB",
+    "GameVersion": "v0.2.6.4b",
+    "DownloadUrl1": "https://pan.baidu.com/s/1oMuEyK7nf5W7bmqY607dTw",
     "DownloadUrl2": "https://cloud.189.cn/t/22ay6vB7zUba",
-    "UpdateDate": "20260526"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "Y5044",
@@ -54775,6 +55306,17 @@
     "DownloadUrl1": "https://pan.baidu.com/s/1CAw18-2lR9XDMbVSdxps9g",
     "DownloadUrl2": "https://cloud.189.cn/t/RRj6fqZ77jMj",
     "UpdateDate": "20260927"
+  },
+  {
+    "GameCode": "Y5059",
+    "Password": "792044",
+    "ChineseName": "异常咖啡机2",
+    "EnglishName": "Anomalous Coffee Machine 2",
+    "Size": "2 GB",
+    "GameVersion": "v1.3.1",
+    "DownloadUrl1": "https://pan.baidu.com/s/1iLnh-gijQhZY8sd8j30nVw",
+    "DownloadUrl2": "https://cloud.189.cn/t/qqI3I3zqQvY3",
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Z.DMDY001",
@@ -55603,14 +56145,14 @@
   },
   {
     "GameCode": "Z0043",
-    "Password": "5874411",
+    "Password": "892279",
     "ChineseName": "战争交响曲 尼菲林传奇",
     "EnglishName": "Symphony of War: The Nephilim Saga",
     "Size": "2GB",
-    "GameVersion": "v1.10.23",
+    "GameVersion": "v20261125",
     "DownloadUrl1": "https://pan.baidu.com/s/1FL6gQIVHFcH51KFkXBTayg",
     "DownloadUrl2": "https://cloud.189.cn/t/jAvu2aveaQZb",
-    "UpdateDate": "20250327"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "Z0044",
@@ -55673,10 +56215,10 @@
     "ChineseName": "战锤40000 战区",
     "EnglishName": "Warhammer 40,000: Battlesector",
     "Size": "25GB",
-    "GameVersion": "Build26223780",
+    "GameVersion": "v1.08.01",
     "DownloadUrl1": "https://pan.baidu.com/s/1AQCuANnpGJSYIqQr-GnFUw",
     "DownloadUrl2": "https://cloud.189.cn/t/7b6vAjaQfAJb",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "Z0046D",
@@ -56494,14 +57036,14 @@
   },
   {
     "GameCode": "Z0106",
-    "Password": "548795",
+    "Password": "933279",
     "ChineseName": "最后的篝火",
     "EnglishName": "The Last Campfire",
     "Size": "2GB",
-    "GameVersion": "v1.0",
+    "GameVersion": "Build7473523",
     "DownloadUrl1": "https://pan.baidu.com/s/1nqawQVDtJNtWFJ_sFeeZ3A",
-    "DownloadUrl2": "",
-    "UpdateDate": "20250101"
+    "DownloadUrl2": "https://cloud.189.cn/t/eMB7Z3NfYZNv",
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Z0107",
@@ -57356,10 +57898,10 @@
     "ChineseName": "灾厄堡垒",
     "EnglishName": "Cataclismo",
     "Size": "8.1 GB",
-    "GameVersion": "v1.5.1.0.471",
+    "GameVersion": "v1.6.2.0.488",
     "DownloadUrl1": "https://pan.baidu.com/s/1CIcFeWHl-tUJrCrnn7QC-g",
     "DownloadUrl2": "https://cloud.189.cn/t/3YBZfuVZRFVj",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Z0195",
@@ -57466,10 +58008,10 @@
     "ChineseName": "战锤40K 星际战士2",
     "EnglishName": "Warhammer 40,000: Space Marine 2",
     "Size": "93.3 GB",
-    "GameVersion": "v15.2",
+    "GameVersion": "v16.0",
     "DownloadUrl1": "https://pan.baidu.com/s/1TIGYs_hfbdOwctHCWoljaA",
     "DownloadUrl2": "https://cloud.189.cn/t/jIrUzyZjYZz2",
-    "UpdateDate": "20261022"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "Z0206",
@@ -57880,14 +58422,14 @@
   },
   {
     "GameCode": "Z0243",
-    "Password": "1236660",
+    "Password": "920152",
     "ChineseName": "战场的赋格曲3",
     "EnglishName": "Fuga: Melodies of Steel 3",
     "Size": "7GB",
-    "GameVersion": "v1.21",
+    "GameVersion": "Build26469884",
     "DownloadUrl1": "https://pan.baidu.com/s/1MVtDY5W0Ii-izZNs1KaReQ",
     "DownloadUrl2": "https://cloud.189.cn/t/U7RFNnFnAJ73",
-    "UpdateDate": "20251115"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Z0244",
@@ -57950,10 +58492,10 @@
     "ChineseName": "真菌朋克",
     "EnglishName": "Mycopunk",
     "Size": "17.2 GB",
-    "GameVersion": "v20261021",
+    "GameVersion": "v2.0.6",
     "DownloadUrl1": "https://pan.baidu.com/s/1ZuRYeKNSyPoxBjyoI8ZtKQ",
     "DownloadUrl2": "https://cloud.189.cn/t/AbuUBjZF7jYn",
-    "UpdateDate": "20261021"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Z0250",
@@ -58291,10 +58833,10 @@
     "ChineseName": "战地模拟器",
     "EnglishName": "Ravenfield",
     "Size": "4.8 GB",
-    "GameVersion": "Build26300076",
+    "GameVersion": "Build26976655",
     "DownloadUrl1": "https://pan.baidu.com/s/1ex_Y_4hEGzXzyFSJIAY0uQ",
     "DownloadUrl2": "https://cloud.189.cn/t/mQ7BfmNrMzEr",
-    "UpdateDate": "20261031"
+    "UpdateDate": "20261130"
   },
   {
     "GameCode": "Z0281",
@@ -58375,14 +58917,14 @@
   },
   {
     "GameCode": "Z0288",
-    "Password": "",
+    "Password": "432052",
     "ChineseName": "灾厄浩劫",
     "EnglishName": "The Scouring",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1H8aG1mmdV2QaxCa5AJ65LQ",
+    "Size": "1 GB",
+    "GameVersion": "Build26678983",
+    "DownloadUrl1": "https://pan.baidu.com/s/19kUhGUAFAoLyDDYFx60WJg",
     "DownloadUrl2": "https://cloud.189.cn/t/V3AbYbIjIz2m",
-    "UpdateDate": ""
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Z0289",
@@ -58434,10 +58976,10 @@
     "ChineseName": "纵横秘湾",
     "EnglishName": "Corsair Cove",
     "Size": "30 GB",
-    "GameVersion": "v1.7.0.249079",
+    "GameVersion": "Build26758922",
     "DownloadUrl1": "https://pan.baidu.com/s/1Ng0t4S3hs0fEIF0uMwtI1w",
     "DownloadUrl2": "https://cloud.189.cn/t/MbM3uueuEzei",
-    "UpdateDate": "20261028"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "Z0294",
@@ -58467,10 +59009,10 @@
     "ChineseName": "桌上谈兵",
     "EnglishName": "Tabletop Tavern",
     "Size": "3.7 GB",
-    "GameVersion": "Build26204175",
+    "GameVersion": "v1.11.24.1",
     "DownloadUrl1": "https://pan.baidu.com/s/1Dq-LdTB1Yem0N-ml1P_Lsw",
     "DownloadUrl2": "https://cloud.189.cn/t/iIbInaJfI7Fb",
-    "UpdateDate": "20261029"
+    "UpdateDate": "20261128"
   },
   {
     "GameCode": "Z0297",
@@ -58529,14 +59071,14 @@
   },
   {
     "GameCode": "Z0302",
-    "Password": "",
-    "ChineseName": "造房子",
-    "EnglishName": "MakeRoom",
-    "Size": "",
-    "GameVersion": "",
-    "DownloadUrl1": "https://pan.baidu.com/s/1M9KxBRGN7kSdsUyAAyL9xQ",
+    "Password": "609734",
+    "ChineseName": "造船师：猎鹰战纪",
+    "EnglishName": "ShipShaper",
+    "Size": "2 GB",
+    "GameVersion": "Build26820174",
+    "DownloadUrl1": "https://pan.baidu.com/s/1kSFPnGmvaT7PfmAL27ISPQ",
     "DownloadUrl2": "https://cloud.189.cn/t/ryQ36zzENbmm",
-    "UpdateDate": ""
+    "UpdateDate": "20261122"
   },
   {
     "GameCode": "Z0303",
@@ -58566,10 +59108,10 @@
     "ChineseName": "针影裁梦",
     "EnglishName": "Dressmaker",
     "Size": "1 GB",
-    "GameVersion": "Build26043449",
+    "GameVersion": "Build26869276",
     "DownloadUrl1": "https://pan.baidu.com/s/1eSIrc8qmklm46S2YFIIBpw",
     "DownloadUrl2": "https://cloud.189.cn/t/zaiMBbMBzQ3q",
-    "UpdateDate": "20261020"
+    "UpdateDate": "20261124"
   },
   {
     "GameCode": "Z0306",
@@ -58577,10 +59119,10 @@
     "ChineseName": "这龙带刀",
     "EnglishName": "Dinoblade",
     "Size": "13 GB",
-    "GameVersion": "Build25978637",
+    "GameVersion": "v20261106",
     "DownloadUrl1": "https://pan.baidu.com/s/14gRcYEXLE9PbAYJPomv7MA",
     "DownloadUrl2": "https://cloud.189.cn/t/jyQFVfzyUrie",
-    "UpdateDate": "20261023"
+    "UpdateDate": "20261125"
   },
   {
     "GameCode": "Z0307",
@@ -58654,10 +59196,10 @@
     "ChineseName": "战争机器 事变日",
     "EnglishName": "Gears of War: E-Day",
     "Size": "115 GB",
-    "GameVersion": "Build26075979",
+    "GameVersion": "v20261125",
     "DownloadUrl1": "https://pan.baidu.com/s/1_B8l34FnLObeL1WTO420kA",
     "DownloadUrl2": "https://cloud.189.cn/t/26FvIrnIj2me",
-    "UpdateDate": "20261023"
+    "UpdateDate": "20261127"
   },
   {
     "GameCode": "Z0314",
@@ -58804,14 +59346,58 @@
   },
   {
     "GameCode": "Z0327",
-    "Password": "",
-    "ChineseName": "战神：崛起",
-    "EnglishName": "God of War: Ascension",
-    "Size": "",
-    "GameVersion": "",
+    "Password": "881668",
+    "ChineseName": "再割一块草坪",
+    "EnglishName": "One More Lawn",
+    "Size": "2 GB",
+    "GameVersion": "Build26825486",
     "DownloadUrl1": "https://pan.baidu.com/s/1pFcbkSo7mlPUGM3kcP5AFA",
     "DownloadUrl2": "https://cloud.189.cn/t/vQzqaq7vINva",
-    "UpdateDate": ""
+    "UpdateDate": "20261125"
+  },
+  {
+    "GameCode": "Z0328",
+    "Password": "666637",
+    "ChineseName": "最后的加油站",
+    "EnglishName": "The Last Gas Station",
+    "Size": "800 MB",
+    "GameVersion": "v1.3.1.211",
+    "DownloadUrl1": "https://pan.baidu.com/s/1dgoMIiei7y2kxG9iEmU6EQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/uaANZ3yAnyUz",
+    "UpdateDate": "20261125"
+  },
+  {
+    "GameCode": "Z0329",
+    "Password": "582142",
+    "ChineseName": "足球经理27 虚拟机版",
+    "EnglishName": "Football Manager 27",
+    "Size": "9.3 GB",
+    "GameVersion": "v27.1.1",
+    "DownloadUrl1": "https://pan.baidu.com/s/1nN3RuuTHybSeVP1jJJ2hXQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/RrIJVnI7BZV3",
+    "UpdateDate": "20261126"
+  },
+  {
+    "GameCode": "Z0330",
+    "Password": "896417",
+    "ChineseName": "正当防卫2",
+    "EnglishName": "Just Cause 2",
+    "Size": "5.6 GB",
+    "GameVersion": "v1.0.0.2.2",
+    "DownloadUrl1": "https://pan.baidu.com/s/1OM4V7zgICkWz-8ytu4RwlQ",
+    "DownloadUrl2": "https://cloud.189.cn/t/IfAj6fBnQj63",
+    "UpdateDate": "20261127"
+  },
+  {
+    "GameCode": "Z0331",
+    "Password": "844048",
+    "ChineseName": "炸弹香蕉",
+    "EnglishName": "BOMBANANA!",
+    "Size": "1.9 GB",
+    "GameVersion": "v1.3.3",
+    "DownloadUrl1": "https://pan.baidu.com/s/1_vGHCn-ZPFIVyLLP4_tXTA",
+    "DownloadUrl2": "https://cloud.189.cn/t/VbQzEjIzi6ry",
+    "UpdateDate": "20261129"
   },
   {
     "GameCode": "Z3001",
@@ -59148,11 +59734,11 @@
     "Password": "422370",
     "ChineseName": "宗门起源",
     "EnglishName": "Eastern Era",
-    "Size": "14.9 GB",
-    "GameVersion": "v20260924",
+    "Size": "28.1 GB",
+    "GameVersion": "v20261121",
     "DownloadUrl1": "https://pan.baidu.com/s/1ai9UmBHDAavrFpCRWW-_dw",
     "DownloadUrl2": "https://cloud.189.cn/t/VNRV7ri2yEJz",
-    "UpdateDate": "20260924"
+    "UpdateDate": "20261121"
   },
   {
     "GameCode": "Z5001",
