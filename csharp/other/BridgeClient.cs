@@ -104,7 +104,7 @@ sealed class WsTransport(WebSocket ws, int bufferSize, CancellationToken tunnelT
 {
     readonly WebSocket _ws = ws;
     readonly CancellationToken _tunnelToken = tunnelToken;
-    static readonly TimeSpan SendTimeout = TimeSpan.FromSeconds(15);
+    static readonly TimeSpan SendTimeout = TimeSpan.FromSeconds(90);
     public WebSocketState State => _ws.State;
     readonly SemaphoreSlim _sendLock = new(1, 1);
     readonly byte[] _buffer = new byte[Math.Max(4096, bufferSize)];
@@ -218,6 +218,7 @@ sealed class FrameBodyStream : Stream
 sealed class BridgeWorker : BackgroundService
 {
     readonly int BodyBufferSize = 65536;
+    readonly int StreamQueueCapacity = 4096;
     readonly int MaxConcurrentStreams = 256;
     public string Server { get; set; }
     public string ClientId { get; set; }
@@ -361,7 +362,7 @@ sealed class BridgeWorker : BackgroundService
                                 break;
                             }
                             if (meta is null) break;
-                            var stream = new StreamContext(frame.Id, 64);
+                            var stream = new StreamContext(frame.Id, StreamQueueCapacity);
                             streams[frame.Id] = stream;
                             _ = HandleStreamAsync(streams, transport, stream, meta, token);
                             break;
@@ -372,9 +373,13 @@ sealed class BridgeWorker : BackgroundService
                     case FrameType.Reset:
                         if (streams.TryGetValue(frame.Id, out var target))
                         {
-                            if (!target.Queue.Writer.TryWrite(frame))
+                            try
                             {
-                                target.Queue.Writer.TryComplete();
+                                // 背压：队列满时等待消费者出队，而不是丢弃整条流
+                                await target.Queue.Writer.WriteAsync(frame, token);
+                            }
+                            catch (ChannelClosedException)
+                            {
                                 streams.TryRemove(frame.Id, out _);
                             }
                         }

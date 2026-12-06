@@ -113,7 +113,7 @@ sealed class WsTransport(WebSocket ws, int bufferSize, CancellationToken tunnelT
 {
     readonly WebSocket _ws = ws;
     readonly CancellationToken _tunnelToken = tunnelToken;
-    static readonly TimeSpan SendTimeout = TimeSpan.FromSeconds(15);
+    static readonly TimeSpan SendTimeout = TimeSpan.FromSeconds(90);
     public WebSocketState State => _ws.State;
     readonly SemaphoreSlim _sendLock = new(1, 1);
     readonly byte[] _buffer = new byte[Math.Max(4096, bufferSize)];
@@ -207,9 +207,13 @@ sealed class ClientConnection(string clientId, WsTransport transport, ILogger lo
                 }
                 if (_streams.TryGetValue(frame.Id, out var stream))
                 {
-                    if (!stream.Queue.Writer.TryWrite(frame))
+                    try
                     {
-                        stream.Queue.Writer.TryComplete();
+                        // 背压：队列满时等待消费者出队，而不是丢弃整条流
+                        await stream.Queue.Writer.WriteAsync(frame, ct);
+                    }
+                    catch (ChannelClosedException)
+                    {
                         _streams.TryRemove(frame.Id, out _);
                     }
                 }
@@ -519,7 +523,7 @@ partial class BridgeStatusJsonContext : JsonSerializerContext
 
 sealed class BridgeHub
 {
-    public readonly int StreamQueueCapacity = 64;
+    public readonly int StreamQueueCapacity = 4096;
     public readonly int BodyBufferSize = 65536;
     public readonly string Url;
     public readonly string Token;
