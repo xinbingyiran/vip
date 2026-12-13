@@ -1502,12 +1502,6 @@
         "filesize": "43.96 G",
         "link_ctime": "2026.08.21",
         "filename": "Ready or Not Build.23037110"
-      },
-      {
-        "DownUrl": "https://cloud.189.cn/t/2InIFzniU7bq?pwd=amh9",
-        "filesize": "49.4 G",
-        "link_ctime": "2024.03.25",
-        "filename": "Ready.or.Not v41630"
       }
     ]
   },
@@ -26524,16 +26518,16 @@
     "post_title": "空洞骑士：丝之歌/Hollow Knight Silksong",
     "GetFileInfo": [
       {
-        "DownUrl": "https://cloud.189.cn/t/Y3YJN3y67FZr?pwd=5fxr",
-        "filesize": "2.26 G",
-        "link_ctime": "2025.09.17",
-        "filename": "Hollow Knight Silksong v1.0.28561"
-      },
-      {
         "DownUrl": "https://cloud.189.cn/t/B7FNbia2memq?pwd=58rg",
         "filesize": "2.26 G",
         "link_ctime": "2025.09.05",
         "filename": "Hollow Knight Silksong v1.0.28324"
+      },
+      {
+        "DownUrl": "https://cloud.189.cn/t/Y3YJN3y67FZr?pwd=5fxr",
+        "filesize": "2.26 G",
+        "link_ctime": "2025.09.17",
+        "filename": "Hollow Knight Silksong v1.0.28561"
       }
     ]
   },
@@ -43412,6 +43406,18 @@
         "filesize": "7.83 G",
         "link_ctime": "2026.12.05",
         "filename": "Second Sun Build.27016749"
+      }
+    ]
+  },
+  {
+    "id": 136783,
+    "post_title": "警察局长模拟器/Police Chief Simulator",
+    "GetFileInfo": [
+      {
+        "DownUrl": "https://cloud.189.cn/t/vI3AB3bYBfqe?pwd=7tsg",
+        "filesize": "15.73 G",
+        "link_ctime": "2026.12.06",
+        "filename": "Police Chief Simulator Build.26923563"
       }
     ]
   },
