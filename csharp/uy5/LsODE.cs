@@ -2,6 +2,7 @@
 using System.Collections.Concurrent;
 using System.Data;
 using System.Net.Http.Headers;
+using System.Runtime.CompilerServices;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -11,7 +12,8 @@ using System.Text.Json.Serialization;
 
 var cd = Environment.CurrentDirectory;
 string[] urls = ["https://www.uy5.net", "http://103.39.221.38:8885"];
-var client = new HttpClient() { Timeout = TimeSpan.FromSeconds(5) };
+var client = new HttpClient() { Timeout = TimeSpan.FromSeconds(30) };
+var clientVersion = "1.6.9";
 // string prestr = "ODE?????";
 // string poststr = "ODE11111";
 // string userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ODE?????/1.4.0 Chrome/91.0.4472.164 Electron/13.6.9 Safari/537.36".Replace(prestr, poststr);
@@ -37,7 +39,7 @@ var apiUrl = urls[0];
 async Task<RetryResult> MainLoopAsync(int urlIndex, CancellationToken token)
 {
     apiUrl = urls[urlIndex];
-    Console.WriteLine($"当前地址：{apiUrl} - 绑定版本: 1.6.1");
+    Console.WriteLine($"当前地址：{apiUrl} - 绑定版本: {clientVersion}");
     try
     {
         var message = new HttpRequestMessage(HttpMethod.Get, $"{apiUrl}/wodown/update.php");
@@ -65,7 +67,7 @@ async Task<RetryResult> MainLoopAsync(int urlIndex, CancellationToken token)
             var readItems = JsonSerializer.Deserialize(text, JsonElementContext.Custom.ODEItemArray)!;
             foreach (var readItem in readItems)
             {
-                var list = readItem.List?.Where(s => s.CoID?.StartsWith("https://") ?? false).ToArray();
+                var list = readItem.List?.Where(s => s.CoID is string url && (url.StartsWith("https://") || url.StartsWith("http://"))).ToArray();
                 if (list?.Length > 0)
                 {
                     items.TryAdd(readItem.ID, readItem with { List = list });
@@ -75,14 +77,14 @@ async Task<RetryResult> MainLoopAsync(int urlIndex, CancellationToken token)
         }
         var index = 0;
         var total = 1;
-        var per = 20;
+        var per = 24;
         while (index++ < total)
         {
             async Task<RetryResult> SubLoopAsync(int urlIndex, CancellationToken token)
             {
                 try
                 {
-                    var resultItem = await GetAppList(cat, index, numberposts: 20, token: token);
+                    var resultItem = await GetAppList(cat, index, clientVersion: clientVersion, numberposts: per, token: token);
                     var list = resultItem.List;
                     var len = list?.Length ?? 0;
                     if (list is null || len <= 0)
@@ -167,26 +169,22 @@ async Task<RetryResult> AddListi(ConcurrentDictionary<int, ODEItem> items, ODEIt
     {
         try
         {
-            var element = await GetAppDownList(newItem.ID.ToString(), null, token)!;
+            var element = await GetAppDownList(newItem.ID.ToString(), clientVersion: clientVersion, token: token)!;
             var list = element.List;
             if (list is null || list.Length is 0)
             {
                 Console.WriteLine($"{newItem.ID} - {newItem.PostTitle}【无数据！】");
                 return RetryResult.Success;
             }
-            if (element.Type != "game")
-            {
-                await FillListIfNeedAsync(list, token);
-            }
-            list = [.. list.Where(s => s.CoID?.StartsWith("https://") ?? false)];
+            list = await UpdateListAsync(list, token);
             if (list.Length is 0)
             {
                 Console.WriteLine($"{newItem.ID} - {newItem.PostTitle}【空数据！】");
                 return RetryResult.Success;
             }
-            if (findItem.List is not null && list.Select(s => s with { CoID = null }).SequenceEqual(findItem.List.Select(s => s with { CoID = null })))
+            if (findItem.List is not null && list.Select(s => s with { Type = null, CoID = null }).SequenceEqual(findItem.List.Select(s => s with { Type = null, CoID = null })))
             {
-                Console.WriteLine($"{newItem.ID} - {newItem.PostTitle}【数据一致！】");
+                //Console.WriteLine($"{newItem.ID} - {newItem.PostTitle}【数据一致！】");
                 return full ? RetryResult.Success : RetryResult.Break;
             }
             newItem.List = list;
@@ -207,27 +205,44 @@ async Task<RetryResult> AddListi(ConcurrentDictionary<int, ODEItem> items, ODEIt
     return result;
 }
 
-async Task FillListIfNeedAsync(ODEFile[] list, CancellationToken token)
+async Task<ODEFile[]> UpdateListAsync(ODEFile[] list, CancellationToken token)
 {
-    for (var i = 0; i < list.Length; i++)
+    var result = new List<ODEFile>(list.Length);
+    foreach (var item in list)
     {
-        var item = list[i];
-        if (string.IsNullOrWhiteSpace(item.CoSize))
+        if (item.Type is "warehousing" || item.CoID is null)
         {
-            item.CoID = $"{apiUrl}/download/list/?path={item.CoID}";
-            //var subList = await GetAppDownList(null, item.CoID, token)!;
-            //if(subList.List?.Length > 0)
-            //{
-            //    item.List = subList.List;
-            //    await FillListIfNeedAsync(item.List, token);
-            //}
+            continue;
+        }
+        else if (item.CoID.StartsWith("http://") || item.CoID.StartsWith("https://"))
+        {
+            result.Add(item);
+        }
+        else if (item.CoID.StartsWith("cloud:"))
+        {
+            var ac = await GetPanAccountShare(item.CoID["cloud:".Length..], token);
+            result.Add(item with { CoID = ac.ShareUrl ?? throw new Exception("未获取到分享路径！") });
+        }
+        else if (item.Type is null or "")
+        {
+            Console.WriteLine($"未指定类型：{JsonSerializer.Serialize(item, JsonElementContext.Request.ODEFile)}");
+        }
+        else if (item.Type is "folder")
+        {
+            var url = $"{apiUrl}/download/list/?path={item.CoID}";
+            result.Add(item with { CoID = url });
+        }
+        else if (item.Type is "file")
+        {
+            var url = $"{apiUrl}/download/?path={item.CoID}";
+            result.Add(item with { CoID = url });
         }
         else
         {
-            item.CoID = $"{apiUrl}/download/?path={item.CoID}";
+            Console.WriteLine($"未识别的格式：【{item.Type}】{JsonSerializer.Serialize(item, JsonElementContext.Request.ODEFile)}");
         }
-        list[i] = item;
     }
+    return [.. result];
 }
 
 // async Task<JsonElement> SaveDownFileSetting(string fileID, bool isPackageInstallable, string fileOpenExePath, CancellationToken token = default)
@@ -276,14 +291,14 @@ async Task FillListIfNeedAsync(ODEFile[] list, CancellationToken token)
 //     var postdata = $"action=getResourceComment&id={id}&fileID={fileID}";
 //     return await GetResourceAsync<JsonElement>(postdata, token);
 // }
-async Task<ODEDownList> GetAppDownList(string? id, string? path, CancellationToken token = default)
+async Task<ODEDownList> GetAppDownList(string? id, string? path = null, string version = "2", string clientVersion = "1.6.9", CancellationToken token = default)
 {
-    var postdata = $"action=getAppDownList&id={id ?? "null"}&path={path ?? "null"}&version=2";
+    var postdata = $"action=getAppDownList&id={id ?? "null"}&path={path ?? "null"}&version={version}&clientVersion={clientVersion}";
     return await GetResourceAsync<ODEDownList>(postdata, token);
 }
-async Task<ODEList> GetAppList(string cat, int newPage, string s = "", string ranking = "", int numberposts = 12, CancellationToken token = default)
+async Task<ODEList> GetAppList(string cat, int newPage, string s = "", string ranking = "", int numberposts = 24, string clientVersion = "1.6.9", CancellationToken token = default)
 {
-    var postdata = $"action=getAppList&cat={cat}&newPage={newPage}&ranking={ranking}&s={s}&numberposts={numberposts}&topicsId={cat}";
+    var postdata = $"action=getAppList&cat={cat}&newPage={newPage}&ranking={ranking}&s={s}&numberposts={numberposts}&topicsId={cat}&clientVersion={clientVersion}";
     return await GetResourceAsync<ODEList>(postdata, token);
 }
 // async Task<JsonElement> GetHomeAppList(string homeSearchContent, CancellationToken token = default)
@@ -309,6 +324,48 @@ async Task<T> GetResourceAsync<T>(string postdata, CancellationToken token = def
     var str = await result.Content.ReadAsStringAsync(token);
     //Console.WriteLine(str);
     return (T?)JsonSerializer.Deserialize(str, JsonElementContext.Custom.GetTypeInfo(typeof(T))!) ?? throw new NullReferenceException();
+}
+
+async Task<T> GetResourceFormAsync<T>(IDictionary<string, string> form, CancellationToken token = default)
+{
+    using var content = new FormUrlEncodedContent(form);
+    using var message = new HttpRequestMessage(HttpMethod.Post, $"{apiUrl}/wodown/resources/") { Content = content };
+    using var resp = await client.SendAsync(message, token);
+    resp.EnsureSuccessStatusCode();
+    var str = await resp.Content.ReadAsStringAsync(token);
+    var obj = JsonSerializer.Deserialize(str, JsonElementContext.Custom.GetTypeInfo(typeof(T)) ?? throw new NotSupportedException(typeof(T).FullName));
+    return obj is T v && !Equals(v, default(T)) ? v : throw new NullReferenceException();
+}
+
+
+// // 1) folderId -> 文件列表
+// async Task<ODEPanFolderFiles> GetPanFolderFiles(string folderId, CancellationToken token = default)
+// {
+//     return await GetResourceFormAsync<ODEPanFolderFiles>(new Dictionary<string, string>
+//     {
+//         ["action"] = "getPanFolderFiles",
+//         ["folderId"] = folderId
+//     }, token);
+// }
+
+// // 2) fileId -> 即时直链（15 分钟，不落盘）
+// async Task<ODEPanDownloadUrl> GetPanDownloadUrl(string fileId, CancellationToken token = default)
+// {
+//     return await GetResourceFormAsync<ODEPanDownloadUrl>(new Dictionary<string, string>
+//     {
+//         ["action"] = "getPanDownloadUrl",
+//         ["fileId"] = fileId
+//     }, token);
+// }
+
+// 3) folderId -> 分享链（长期可用）
+async Task<ODEPanAccountShare> GetPanAccountShare(string folderId, CancellationToken token = default)
+{
+    return await GetResourceFormAsync<ODEPanAccountShare>(new Dictionary<string, string>
+    {
+        ["action"] = "getPanAccountShare",
+        ["folderId"] = folderId
+    }, token);
 }
 
 static string EncryptData(string input, int key = 3)
@@ -422,8 +479,9 @@ record struct ODEItem
 
 record struct ODEDownList
 {
-    [JsonPropertyName("type")]
-    public string? Type { get; set; }
+    // [JsonPropertyName("type")]//game
+    // [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
+    // public string? Type { get; set; }
     [JsonPropertyName("list")]
     public ODEFile[]? List { get; set; }
 
@@ -439,16 +497,78 @@ record struct ODEFile
     public string? CoName { get; set; }
     [JsonPropertyName("coID")]
     public string? CoID { get; set; }
-    //[JsonPropertyName("type")]
-    //public string? Type { get; set; }
+    [JsonPropertyName("type")]//warehousing/file/folder
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
+    public string? Type { get; set; }
     // [JsonPropertyName("path")]
     // public string? Path { get; set; }
     // [JsonPropertyName("openPath")]
     // public string? OpenPath { get; set; }
 }
+record struct ODEPanFolderFiles
+{
+    [JsonPropertyName("erron")]
+    public int Erron { get; set; }
+    [JsonPropertyName("msg")]
+    public string? Msg { get; set; }
+    [JsonPropertyName("folder")]
+    public ODEPanFolder? Folder { get; set; }
+    [JsonPropertyName("files")]
+    public ODEPanFile[]? Files { get; set; }
+
+    public bool Ok => Erron == 0;
+}
+
+record struct ODEPanFolder
+{
+    [JsonPropertyName("id")]
+    public long Id { get; set; }
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+}
+
+record struct ODEPanFile
+{
+    [JsonPropertyName("fileId")]
+    public string? FileId { get; set; }
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+    [JsonPropertyName("size")]
+    public string? Size { get; set; }
+    [JsonPropertyName("relativePath")]
+    public string? RelativePath { get; set; }
+}
+
+record struct ODEPanDownloadUrl
+{
+    [JsonPropertyName("erron")]
+    public int Erron { get; set; }
+    [JsonPropertyName("msg")]
+    public string? Msg { get; set; }
+    [JsonPropertyName("url")]
+    public string? Url { get; set; }
+}
+
+record struct ODEPanAccountShare
+{
+    [JsonPropertyName("erron")]
+    public int Erron { get; set; }
+    [JsonPropertyName("msg")]
+    public string? Msg { get; set; }
+    [JsonPropertyName("useOwnAccount")]
+    public int UseOwnAccount { get; set; }
+    [JsonPropertyName("panAccountId")]
+    public int PanAccountId { get; set; }
+    [JsonPropertyName("download_id")]
+    public string? DownloadId { get; set; }
+    [JsonPropertyName("pass")]
+    public string? Pass { get; set; }
+    [JsonPropertyName("shareUrl")]
+    public string? ShareUrl { get; set; }
+}
 
 // 优化后的转换器：直接用ValueSpan转字符串，极简且通用
-public class NumberToStringConverter : JsonConverter<string?>
+internal class NumberToStringConverter : JsonConverter<string?>
 {
     public override string? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType switch
     {
@@ -473,6 +593,11 @@ public class NumberToStringConverter : JsonConverter<string?>
 [JsonSerializable(typeof(ODEUpdateInfo))]
 [JsonSerializable(typeof(ODEList))]
 [JsonSerializable(typeof(ODEDownList))]
+[JsonSerializable(typeof(ODEPanFolderFiles))]
+[JsonSerializable(typeof(ODEPanFolder))]
+[JsonSerializable(typeof(ODEPanFile))]
+[JsonSerializable(typeof(ODEPanDownloadUrl))]
+[JsonSerializable(typeof(ODEPanAccountShare))]
 
 internal partial class JsonElementContext : JsonSerializerContext
 {
